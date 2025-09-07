@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Company - Layoff Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="search-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-chart-line"></i>
+                <span>LayoffTracker</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#states" class="nav-link">States</a></li>
+                <li><a href="searchbycompany.html" class="nav-link active">Search Companies</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="search-hero">
+        <div class="floating-shape-1"></div>
+        <div class="floating-shape-2"></div>
+        <div class="floating-shape-3"></div>
+        <div class="container">
+            <div class="search-hero-content">
+                <h1>Search Your Company</h1>
+                <p>Check if your company is affected by recent or upcoming layoffs</p>
+                
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" id="companySearchInput" placeholder="Enter your company name..." class="search-input">
+                        <button id="searchBtn" class="search-btn">
+                            <i class="fas fa-search"></i>
+                            Search
+                        </button>
+                    </div>
+                    <div id="searchSuggestions" class="search-suggestions"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Results Section -->
+    <section class="search-results-section" id="searchResultsSection" style="display: none;">
+        <div class="container">
+            <div class="search-results-header">
+                <h2 id="searchResultsTitle">Search Results</h2>
+                <button id="clearSearch" class="clear-search-btn">
+                    <i class="fas fa-times"></i>
+                    Clear Search
+                </button>
+            </div>
+            
+            <div id="searchResults" class="search-results">
+                <!-- Results will be populated here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Details Section -->
+    <section class="company-details-section" id="companyDetailsSection" style="display: none;">
+        <div class="container">
+            <div class="company-header">
+                <h2 id="companyName">Company Name</h2>
+                <div class="company-status" id="companyStatus">
+                    <span class="status-badge affected">Affected</span>
+                </div>
+            </div>
+            
+            <div class="company-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="totalLayoffs">0</div>
+                        <div class="stat-label">Total Layoffs</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="upcomingLayoffs">0</div>
+                        <div class="stat-label">Upcoming</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="recentLayoffs">0</div>
+                        <div class="stat-label">Recent</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="statesAffected">0</div>
+                        <div class="stat-label">States</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Layoffs -->
+            <div class="layoffs-section" id="upcomingSection">
+                <h3 class="section-title">
+                    <i class="fas fa-clock"></i>
+                    Upcoming Layoffs
+                </h3>
+                <div id="upcomingLayoffsList" class="layoffs-list">
+                    <!-- Upcoming layoffs will be populated here -->
+                </div>
+            </div>
+
+            <!-- Recent Layoffs -->
+            <div class="layoffs-section" id="recentSection">
+                <h3 class="section-title">
+                    <i class="fas fa-history"></i>
+                    Recent Layoffs
+                </h3>
+                <div id="recentLayoffsList" class="layoffs-list">
+                    <!-- Recent layoffs will be populated here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loading States -->
+    <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Searching for your company...</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data-loader.js"></script>
+    <script src="search-script.js"></script>
+</body>
+</html>

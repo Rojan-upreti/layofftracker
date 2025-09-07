@@ -1,0 +1,4951 @@
+{
+  "totalLayoffs": 9540,
+  "industryData": [
+    {
+      "name": "Retail",
+      "layoffs": 2491,
+      "percentage": 26,
+      "companies": [
+        {
+          "name": "Walmart",
+          "layoffs": 481,
+          "city": "Hoboken",
+          "effectiveDate": "2025-06-13T04:00:00.000Z"
+        },
+        {
+          "name": "JoAnn Stores Support Center",
+          "layoffs": 131,
+          "city": "Multiple NJ Counties",
+          "effectiveDate": "2025-05-29T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "JoAnn Stores Support Center",
+          "layoffs": 131,
+          "city": "Multiple NJ Counties",
+          "effectiveDate": "2025-06-12T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Forever 21",
+          "layoffs": 30,
+          "city": "Multiple NJ cities",
+          "effectiveDate": "2025-06-11T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Forever 21",
+          "layoffs": 29,
+          "city": "Multiple NJ cities",
+          "effectiveDate": "2025-06-25T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Dufry by Avolta",
+          "layoffs": 80,
+          "city": "East Rutherford",
+          "effectiveDate": "2025-07-09T04:00:00.000Z"
+        },
+        {
+          "name": "Rite Aid",
+          "layoffs": 1122,
+          "city": "Throughout NJ",
+          "effectiveDate": "2025-06-04T04:00:00.000Z"
+        },
+        {
+          "name": "Walmart",
+          "layoffs": 187,
+          "city": "Hoboken",
+          "effectiveDate": "2025-08-22T04:00:00.000Z"
+        },
+        {
+          "name": "At Home",
+          "layoffs": 77,
+          "city": "Princeton, Ledgewood, Middletown Township",
+          "effectiveDate": "2025-09-30T04:00:00.000Z"
+        },
+        {
+          "name": "Claire's Boutiques Inc.",
+          "layoffs": 155,
+          "city": "Multiple NJ Counties",
+          "effectiveDate": "2025-11-03T05:00:00.000Z"
+        },
+        {
+          "name": "YNAP Corporation",
+          "layoffs": 68,
+          "city": "Mahwah",
+          "effectiveDate": "2025-11-15T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Pharmaceuticals",
+      "layoffs": 1789,
+      "percentage": 19,
+      "companies": [
+        {
+          "name": "Kyowa Kirin, Inc.",
+          "layoffs": 52,
+          "city": "Princeton",
+          "effectiveDate": "2025-05-01T04:00:00.000Z"
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 14,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-04-24T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 5
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 14,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-07-03T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 5
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 14,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-07-18T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 5
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 14,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-07-31T04:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 5
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 11,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-12-11T05:00:00.000Z",
+          "layoffRound": 5,
+          "totalRounds": 5
+        },
+        {
+          "name": "Boehringer Ingelheim Animal Health",
+          "layoffs": 45,
+          "city": "New Brunswick",
+          "effectiveDate": "2025-06-30T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Boehringer Ingelheim Animal Health",
+          "layoffs": 45,
+          "city": "New Brunswick",
+          "effectiveDate": "2025-12-31T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Eisai",
+          "layoffs": 15,
+          "city": "Nutley",
+          "effectiveDate": "2025-03-31T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 4
+        },
+        {
+          "name": "Eisai",
+          "layoffs": 15,
+          "city": "Nutley",
+          "effectiveDate": "2025-04-07T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 4
+        },
+        {
+          "name": "Eisai",
+          "layoffs": 15,
+          "city": "Nutley",
+          "effectiveDate": "2025-04-30T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 4
+        },
+        {
+          "name": "Eisai",
+          "layoffs": 12,
+          "city": "Nutley",
+          "effectiveDate": "2025-05-30T04:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 4
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 56,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-05-22T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 4
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 56,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-06-06T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 4
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 56,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-06-20T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 4
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 55,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-08-01T04:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 4
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 214,
+          "city": "East Hanover",
+          "effectiveDate": "2025-06-13T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 213,
+          "city": "East Hanover",
+          "effectiveDate": "2025-10-24T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Organon",
+          "layoffs": 31,
+          "city": "Jersey City",
+          "effectiveDate": "2025-04-30T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 3
+        },
+        {
+          "name": "Organon",
+          "layoffs": 31,
+          "city": "Jersey City",
+          "effectiveDate": "2025-05-30T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 3
+        },
+        {
+          "name": "Organon",
+          "layoffs": 31,
+          "city": "Jersey City",
+          "effectiveDate": "2025-05-31T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 3
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-05-09T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-07-31T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-08-29T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-09-01T04:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-09-30T04:00:00.000Z",
+          "layoffRound": 5,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-10-03T04:00:00.000Z",
+          "layoffRound": 6,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-10-10T04:00:00.000Z",
+          "layoffRound": 7,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-10-24T04:00:00.000Z",
+          "layoffRound": 8,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-11-21T05:00:00.000Z",
+          "layoffRound": 9,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-12-05T05:00:00.000Z",
+          "layoffRound": 10,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-12-12T05:00:00.000Z",
+          "layoffRound": 11,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-12-19T05:00:00.000Z",
+          "layoffRound": 12,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 37,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2026-01-02T05:00:00.000Z",
+          "layoffRound": 13,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 35,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2026-03-27T04:00:00.000Z",
+          "layoffRound": 14,
+          "totalRounds": 14
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 17,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-09-25T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 4
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 17,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-10-24T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 4
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 17,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2025-12-19T05:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 4
+        },
+        {
+          "name": "Bristol Myers Squibb (BMS)",
+          "layoffs": 17,
+          "city": "Lawrence Twp",
+          "effectiveDate": "2026-01-15T05:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 4
+        },
+        {
+          "name": "Rocket Pharmaceuticals",
+          "layoffs": 40,
+          "city": "Cranbury",
+          "effectiveDate": "2025-10-23T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Rocket Pharmaceuticals",
+          "layoffs": 40,
+          "city": "Cranbury",
+          "effectiveDate": "2025-12-31T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Merck & Co.",
+          "layoffs": 58,
+          "city": "Rahway",
+          "effectiveDate": "2025-11-14T05:00:00.000Z"
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 10,
+          "city": "East Hanover",
+          "effectiveDate": "2025-11-28T05:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 6
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 10,
+          "city": "East Hanover",
+          "effectiveDate": "2025-12-31T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 6
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 10,
+          "city": "East Hanover",
+          "effectiveDate": "2026-01-19T05:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 6
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 10,
+          "city": "East Hanover",
+          "effectiveDate": "2026-01-30T05:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 6
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 10,
+          "city": "East Hanover",
+          "effectiveDate": "2026-03-06T05:00:00.000Z",
+          "layoffRound": 5,
+          "totalRounds": 6
+        },
+        {
+          "name": "Novartis",
+          "layoffs": 8,
+          "city": "East Hanover",
+          "effectiveDate": "2026-06-26T04:00:00.000Z",
+          "layoffRound": 6,
+          "totalRounds": 6
+        }
+      ]
+    },
+    {
+      "name": "Manufacturing",
+      "layoffs": 856,
+      "percentage": 9,
+      "companies": [
+        {
+          "name": "Henry Bayonne LLC",
+          "layoffs": 84,
+          "city": "Bayonne",
+          "effectiveDate": "2025-03-13T04:00:00.000Z"
+        },
+        {
+          "name": "Henry RAC Holding Corp",
+          "layoffs": 62,
+          "city": "Bayonne",
+          "effectiveDate": "2025-03-13T04:00:00.000Z"
+        },
+        {
+          "name": "Barrette Outdoor Living, Inc",
+          "layoffs": 120,
+          "city": "Egg Harbor City",
+          "effectiveDate": "2025-07-01T04:00:00.000Z"
+        },
+        {
+          "name": "PHV Corp",
+          "layoffs": 30,
+          "city": "Bridgewater",
+          "effectiveDate": "2025-12-01T05:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "PHV Corp",
+          "layoffs": 29,
+          "city": "Bridgewater",
+          "effectiveDate": "2026-01-01T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Kinkisharyo International",
+          "layoffs": 72,
+          "city": "Jersey City",
+          "effectiveDate": "2025-06-13T04:00:00.000Z"
+        },
+        {
+          "name": "PVH Corp.",
+          "layoffs": 51,
+          "city": "Bridgewater",
+          "effectiveDate": "2026-02-14T05:00:00.000Z"
+        },
+        {
+          "name": "USA DBA Charwells",
+          "layoffs": 73,
+          "city": "Orange",
+          "effectiveDate": "2025-06-27T04:00:00.000Z"
+        },
+        {
+          "name": "Ashland Inc.",
+          "layoffs": 19,
+          "city": "Sayreville",
+          "effectiveDate": "2025-08-01T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 3
+        },
+        {
+          "name": "Ashland Inc.",
+          "layoffs": 19,
+          "city": "Sayreville",
+          "effectiveDate": "2025-08-29T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 3
+        },
+        {
+          "name": "Ashland Inc.",
+          "layoffs": 17,
+          "city": "Sayreville",
+          "effectiveDate": "2025-09-30T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 3
+        },
+        {
+          "name": "Spiral Binding",
+          "layoffs": 137,
+          "city": "Totowa",
+          "effectiveDate": "2025-10-27T04:00:00.000Z"
+        },
+        {
+          "name": "Mark Anthony Brewing",
+          "layoffs": 72,
+          "city": "Hillside",
+          "effectiveDate": "2025-09-26T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Mark Anthony Brewing",
+          "layoffs": 71,
+          "city": "Hillside",
+          "effectiveDate": "2025-11-03T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        }
+      ]
+    },
+    {
+      "name": "Financial Services",
+      "layoffs": 804,
+      "percentage": 8,
+      "companies": [
+        {
+          "name": "Barclays Services Corporation",
+          "layoffs": 35,
+          "city": "Whippany",
+          "effectiveDate": "2025-04-16T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Barclays Services Corporation",
+          "layoffs": 34,
+          "city": "Whippany",
+          "effectiveDate": "2025-05-01T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "JP Morgan Chase Bank",
+          "layoffs": 121,
+          "city": "Jersey City",
+          "effectiveDate": "2025-05-05T04:00:00.000Z"
+        },
+        {
+          "name": "Barclays Services Corporation",
+          "layoffs": 39,
+          "city": "Whippany",
+          "effectiveDate": "2025-06-23T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Barclays Services Corporation",
+          "layoffs": 39,
+          "city": "Whippany",
+          "effectiveDate": "2025-07-07T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "UBS",
+          "layoffs": 25,
+          "city": "Weehawken",
+          "effectiveDate": "2025-03-25T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "UBS",
+          "layoffs": 25,
+          "city": "Weehawken",
+          "effectiveDate": "2025-03-27T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 7,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-03-31T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 8
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 7,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-04-29T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 8
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 7,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-05-19T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 8
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 7,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-06-05T04:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 8
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 7,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-06-16T04:00:00.000Z",
+          "layoffRound": 5,
+          "totalRounds": 8
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 7,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-06-23T04:00:00.000Z",
+          "layoffRound": 6,
+          "totalRounds": 8
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 7,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-06-25T04:00:00.000Z",
+          "layoffRound": 7,
+          "totalRounds": 8
+        },
+        {
+          "name": "TD Bank N.A.",
+          "layoffs": 3,
+          "city": "Cherry Hill",
+          "effectiveDate": "2025-06-26T04:00:00.000Z",
+          "layoffRound": 8,
+          "totalRounds": 8
+        },
+        {
+          "name": "JP Morgan Chase Bank",
+          "layoffs": 145,
+          "city": "Jersey City",
+          "effectiveDate": "2025-06-23T04:00:00.000Z"
+        },
+        {
+          "name": "JP Morgan Chase",
+          "layoffs": 63,
+          "city": "Jersey City",
+          "effectiveDate": "2025-08-04T04:00:00.000Z"
+        },
+        {
+          "name": "Prudential",
+          "layoffs": 29,
+          "city": "Newark",
+          "effectiveDate": "2025-07-31T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Prudential",
+          "layoffs": 28,
+          "city": "Newark",
+          "effectiveDate": "2025-10-18T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Citibank",
+          "layoffs": 11,
+          "city": "Jersey City",
+          "effectiveDate": "2025-10-21T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 5
+        },
+        {
+          "name": "Citibank",
+          "layoffs": 11,
+          "city": "Jersey City",
+          "effectiveDate": "2025-10-28T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 5
+        },
+        {
+          "name": "Citibank",
+          "layoffs": 11,
+          "city": "Jersey City",
+          "effectiveDate": "2025-10-29T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 5
+        },
+        {
+          "name": "Citibank",
+          "layoffs": 11,
+          "city": "Jersey City",
+          "effectiveDate": "2025-11-03T05:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 5
+        },
+        {
+          "name": "Citibank",
+          "layoffs": 8,
+          "city": "Jersey City",
+          "effectiveDate": "2025-11-09T05:00:00.000Z",
+          "layoffRound": 5,
+          "totalRounds": 5
+        },
+        {
+          "name": "Valley National Bank",
+          "layoffs": 30,
+          "city": "Morristown",
+          "effectiveDate": "2025-06-13T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Valley National Bank",
+          "layoffs": 29,
+          "city": "Morristown",
+          "effectiveDate": "2025-08-22T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "JP Morgan Chase",
+          "layoffs": 58,
+          "city": "Jersey City",
+          "effectiveDate": "2025-11-24T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Food Service",
+      "layoffs": 594,
+      "percentage": 6,
+      "companies": [
+        {
+          "name": "Whitsons Food Service",
+          "layoffs": 66,
+          "city": "Edison",
+          "effectiveDate": "2025-04-18T04:00:00.000Z"
+        },
+        {
+          "name": "GMRI Inc. T/A Bahama Breeze",
+          "layoffs": 327,
+          "city": "Paramus",
+          "effectiveDate": "2025-05-15T04:00:00.000Z"
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-06-27T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-07-11T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-08-11T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-08-29T04:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-09-08T04:00:00.000Z",
+          "layoffRound": 5,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-09-10T04:00:00.000Z",
+          "layoffRound": 6,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-09-11T04:00:00.000Z",
+          "layoffRound": 7,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-09-12T04:00:00.000Z",
+          "layoffRound": 8,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-10-31T04:00:00.000Z",
+          "layoffRound": 9,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-11-01T04:00:00.000Z",
+          "layoffRound": 10,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 17,
+          "city": "Fairfield",
+          "effectiveDate": "2025-11-17T05:00:00.000Z",
+          "layoffRound": 11,
+          "totalRounds": 12
+        },
+        {
+          "name": "Panera",
+          "layoffs": 14,
+          "city": "Fairfield",
+          "effectiveDate": "2026-02-14T05:00:00.000Z",
+          "layoffRound": 12,
+          "totalRounds": 12
+        }
+      ]
+    },
+    {
+      "name": "Transportation",
+      "layoffs": 427,
+      "percentage": 4,
+      "companies": [
+        {
+          "name": "TransAale",
+          "layoffs": 65,
+          "city": "Cinnaminson",
+          "effectiveDate": "2025-08-15T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "TransAale",
+          "layoffs": 64,
+          "city": "Cinnaminson",
+          "effectiveDate": "2025-09-29T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "KRP Transport",
+          "layoffs": 298,
+          "city": "Burlington",
+          "effectiveDate": "2025-09-15T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Logistics",
+      "layoffs": 426,
+      "percentage": 4,
+      "companies": [
+        {
+          "name": "GEODIS Logistics",
+          "layoffs": 92,
+          "city": "Monroe Township",
+          "effectiveDate": "2025-04-27T04:00:00.000Z"
+        },
+        {
+          "name": "GEODIS Logistics",
+          "layoffs": 334,
+          "city": "Monroe Township",
+          "effectiveDate": "2025-07-31T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "layoffs": 382,
+      "percentage": 4,
+      "companies": [
+        {
+          "name": "Optum Services",
+          "layoffs": 71,
+          "city": "Basking Ridge",
+          "effectiveDate": "2025-04-23T04:00:00.000Z"
+        },
+        {
+          "name": "BioReference Health",
+          "layoffs": 42,
+          "city": "Elmwood Park",
+          "effectiveDate": "2025-01-01T05:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "BioReference Health",
+          "layoffs": 42,
+          "city": "Elmwood Park",
+          "effectiveDate": "2025-03-31T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Cigna Evernorth Services, Inc.",
+          "layoffs": 16,
+          "city": "Morris Plains",
+          "effectiveDate": "2025-03-15T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 4
+        },
+        {
+          "name": "Cigna Evernorth Services, Inc.",
+          "layoffs": 16,
+          "city": "Morris Plains",
+          "effectiveDate": "2025-03-29T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 4
+        },
+        {
+          "name": "Cigna Evernorth Services, Inc.",
+          "layoffs": 16,
+          "city": "Morris Plains",
+          "effectiveDate": "2025-04-12T04:00:00.000Z",
+          "layoffRound": 3,
+          "totalRounds": 4
+        },
+        {
+          "name": "Cigna Evernorth Services, Inc.",
+          "layoffs": 14,
+          "city": "Morris Plains",
+          "effectiveDate": "2025-07-03T04:00:00.000Z",
+          "layoffRound": 4,
+          "totalRounds": 4
+        },
+        {
+          "name": "Summit BHC New Jersey",
+          "layoffs": 96,
+          "city": "Bridgeton",
+          "effectiveDate": "2025-07-30T04:00:00.000Z"
+        },
+        {
+          "name": "BioReference Health",
+          "layoffs": 35,
+          "city": "Elmwood Park",
+          "effectiveDate": "2025-07-14T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "BioReference Health",
+          "layoffs": 34,
+          "city": "Elmwood Park",
+          "effectiveDate": "2025-09-15T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        }
+      ]
+    },
+    {
+      "name": "Non-Profit",
+      "layoffs": 274,
+      "percentage": 3,
+      "companies": [
+        {
+          "name": "CWS (Church World Service, Inc.)",
+          "layoffs": 40,
+          "city": "Jersey City",
+          "effectiveDate": "2025-01-31T05:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "CWS (Church World Service, Inc.)",
+          "layoffs": 39,
+          "city": "Jersey City",
+          "effectiveDate": "2025-02-03T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "RCHP (Reformed Church of Highland Park Affordable Housing Corporation)",
+          "layoffs": 195,
+          "city": "Highland Park",
+          "effectiveDate": "2025-02-10T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Consumer Goods",
+      "layoffs": 259,
+      "percentage": 3,
+      "companies": [
+        {
+          "name": "Mead Johnson, RB Health, and Reckitt Benckiser",
+          "layoffs": 95,
+          "city": "Parsippany",
+          "effectiveDate": "2024-09-08T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Mead Johnson, RB Health, and Reckitt Benckiser",
+          "layoffs": 95,
+          "city": "Parsippany",
+          "effectiveDate": "2025-08-01T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Kenvue",
+          "layoffs": 35,
+          "city": "Summit",
+          "effectiveDate": "2025-10-10T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Kenvue",
+          "layoffs": 34,
+          "city": "Summit",
+          "effectiveDate": "2025-12-19T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        }
+      ]
+    },
+    {
+      "name": "Staffing",
+      "layoffs": 236,
+      "percentage": 2,
+      "companies": [
+        {
+          "name": "Ranstad US",
+          "layoffs": 236,
+          "city": "Secaucus",
+          "effectiveDate": "2025-08-12T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "layoffs": 229,
+      "percentage": 2,
+      "companies": [
+        {
+          "name": "Planitro",
+          "layoffs": 100,
+          "city": "Denville",
+          "effectiveDate": "2025-02-11T05:00:00.000Z"
+        },
+        {
+          "name": "TEKsystems",
+          "layoffs": 29,
+          "city": "Secaucus",
+          "effectiveDate": "2025-08-12T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "TEKsystems",
+          "layoffs": 29,
+          "city": "Secaucus",
+          "effectiveDate": "2025-11-07T05:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        },
+        {
+          "name": "Accenture",
+          "layoffs": 71,
+          "city": "Morristown",
+          "effectiveDate": "2025-08-29T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Education",
+      "layoffs": 176,
+      "percentage": 2,
+      "companies": [
+        {
+          "name": "Edison Job Corps - ON HOLD",
+          "layoffs": 88,
+          "city": "Edison",
+          "effectiveDate": "2025-06-06T04:00:00.000Z",
+          "layoffRound": 1,
+          "totalRounds": 2
+        },
+        {
+          "name": "Edison Job Corps - ON HOLD",
+          "layoffs": 88,
+          "city": "Edison",
+          "effectiveDate": "2025-06-30T04:00:00.000Z",
+          "layoffRound": 2,
+          "totalRounds": 2
+        }
+      ]
+    },
+    {
+      "name": "Distribution",
+      "layoffs": 171,
+      "percentage": 2,
+      "companies": [
+        {
+          "name": "Essendant",
+          "layoffs": 171,
+          "city": "Cranbury",
+          "effectiveDate": "2025-12-01T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Food Production",
+      "layoffs": 152,
+      "percentage": 2,
+      "companies": [
+        {
+          "name": "Ready Pac Produce",
+          "layoffs": 75,
+          "city": "Florence",
+          "effectiveDate": "2025-04-01T04:00:00.000Z"
+        },
+        {
+          "name": "Seviroli Foods",
+          "layoffs": 77,
+          "city": "Bellmawr",
+          "effectiveDate": "2025-08-13T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Professional Services",
+      "layoffs": 130,
+      "percentage": 1,
+      "companies": [
+        {
+          "name": "Ernst & Young",
+          "layoffs": 130,
+          "city": "Hudson & Middlesex Counties",
+          "effectiveDate": "2025-10-31T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Gaming",
+      "layoffs": 83,
+      "percentage": 1,
+      "companies": [
+        {
+          "name": "BetMGM",
+          "layoffs": 83,
+          "city": "Jersey City",
+          "effectiveDate": "2025-05-27T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "layoffs": 61,
+      "percentage": 1,
+      "companies": [
+        {
+          "name": "Brinks Home",
+          "layoffs": 61,
+          "city": "Monmouth County",
+          "effectiveDate": "2025-06-30T04:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "monthlyTrends": {
+    "January": 307,
+    "February": 1548,
+    "March": 1766,
+    "April": 543,
+    "May": 3013,
+    "June": 1013,
+    "July": 381,
+    "August": 545,
+    "September": 424
+  },
+  "upcomingLayoffs": [
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "9/8/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 2,
+      "layoffRound": 5,
+      "totalRounds": 12
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "9/10/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 4,
+      "layoffRound": 6,
+      "totalRounds": 12
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "9/11/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 5,
+      "layoffRound": 7,
+      "totalRounds": 12
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "9/12/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 6,
+      "layoffRound": 8,
+      "totalRounds": 12
+    },
+    {
+      "company": "KRP Transport",
+      "layoffs": 298,
+      "date": "9/15/2025",
+      "description": "298 employees affected in Burlington",
+      "industry": "Transportation",
+      "status": "scheduled",
+      "daysUntil": 9
+    },
+    {
+      "company": "BioReference Health",
+      "layoffs": 34,
+      "date": "9/15/2025",
+      "description": "34 employees affected in Elmwood Park",
+      "industry": "Healthcare",
+      "status": "scheduled",
+      "daysUntil": 9,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 17,
+      "date": "9/25/2025",
+      "description": "17 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 19,
+      "layoffRound": 1,
+      "totalRounds": 4
+    },
+    {
+      "company": "Mark Anthony Brewing",
+      "layoffs": 72,
+      "date": "9/26/2025",
+      "description": "72 employees affected in Hillside",
+      "industry": "Manufacturing",
+      "status": "scheduled",
+      "daysUntil": 20,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "TransAale",
+      "layoffs": 64,
+      "date": "9/29/2025",
+      "description": "64 employees affected in Cinnaminson",
+      "industry": "Transportation",
+      "status": "scheduled",
+      "daysUntil": 23,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "9/30/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 24,
+      "layoffRound": 5,
+      "totalRounds": 14
+    },
+    {
+      "company": "At Home",
+      "layoffs": 77,
+      "date": "9/30/2025",
+      "description": "77 employees affected in Princeton, Ledgewood, Middletown Township",
+      "industry": "Retail",
+      "status": "scheduled",
+      "daysUntil": 24
+    },
+    {
+      "company": "Ashland Inc.",
+      "layoffs": 17,
+      "date": "9/30/2025",
+      "description": "17 employees affected in Sayreville",
+      "industry": "Manufacturing",
+      "status": "scheduled",
+      "daysUntil": 24,
+      "layoffRound": 3,
+      "totalRounds": 3
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "10/3/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 27,
+      "layoffRound": 6,
+      "totalRounds": 14
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "10/10/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 34,
+      "layoffRound": 7,
+      "totalRounds": 14
+    },
+    {
+      "company": "Kenvue",
+      "layoffs": 35,
+      "date": "10/10/2025",
+      "description": "35 employees affected in Summit",
+      "industry": "Consumer Goods",
+      "status": "scheduled",
+      "daysUntil": 34,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Prudential",
+      "layoffs": 28,
+      "date": "10/18/2025",
+      "description": "28 employees affected in Newark",
+      "industry": "Financial Services",
+      "status": "scheduled",
+      "daysUntil": 42,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Citibank",
+      "layoffs": 11,
+      "date": "10/21/2025",
+      "description": "11 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "scheduled",
+      "daysUntil": 45,
+      "layoffRound": 1,
+      "totalRounds": 5
+    },
+    {
+      "company": "Rocket Pharmaceuticals",
+      "layoffs": 40,
+      "date": "10/23/2025",
+      "description": "40 employees affected in Cranbury",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 47,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 213,
+      "date": "10/24/2025",
+      "description": "213 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 48,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "10/24/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 48,
+      "layoffRound": 8,
+      "totalRounds": 14
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 17,
+      "date": "10/24/2025",
+      "description": "17 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 48,
+      "layoffRound": 2,
+      "totalRounds": 4
+    },
+    {
+      "company": "Spiral Binding",
+      "layoffs": 137,
+      "date": "10/27/2025",
+      "description": "137 employees affected in Totowa",
+      "industry": "Manufacturing",
+      "status": "scheduled",
+      "daysUntil": 51
+    },
+    {
+      "company": "Citibank",
+      "layoffs": 11,
+      "date": "10/28/2025",
+      "description": "11 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "scheduled",
+      "daysUntil": 52,
+      "layoffRound": 2,
+      "totalRounds": 5
+    },
+    {
+      "company": "Citibank",
+      "layoffs": 11,
+      "date": "10/29/2025",
+      "description": "11 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "scheduled",
+      "daysUntil": 53,
+      "layoffRound": 3,
+      "totalRounds": 5
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "10/31/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 55,
+      "layoffRound": 9,
+      "totalRounds": 12
+    },
+    {
+      "company": "Ernst & Young",
+      "layoffs": 130,
+      "date": "10/31/2025",
+      "description": "130 employees affected in Hudson & Middlesex Counties",
+      "industry": "Professional Services",
+      "status": "scheduled",
+      "daysUntil": 55
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "11/1/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 56,
+      "layoffRound": 10,
+      "totalRounds": 12
+    },
+    {
+      "company": "Citibank",
+      "layoffs": 11,
+      "date": "11/3/2025",
+      "description": "11 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "scheduled",
+      "daysUntil": 58,
+      "layoffRound": 4,
+      "totalRounds": 5
+    },
+    {
+      "company": "Claire's Boutiques Inc.",
+      "layoffs": 155,
+      "date": "11/3/2025",
+      "description": "155 employees affected in Multiple NJ Counties",
+      "industry": "Retail",
+      "status": "scheduled",
+      "daysUntil": 58
+    },
+    {
+      "company": "Mark Anthony Brewing",
+      "layoffs": 71,
+      "date": "11/3/2025",
+      "description": "71 employees affected in Hillside",
+      "industry": "Manufacturing",
+      "status": "scheduled",
+      "daysUntil": 58,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "TEKsystems",
+      "layoffs": 29,
+      "date": "11/7/2025",
+      "description": "29 employees affected in Secaucus",
+      "industry": "Technology",
+      "status": "scheduled",
+      "daysUntil": 62,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Citibank",
+      "layoffs": 8,
+      "date": "11/9/2025",
+      "description": "8 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "scheduled",
+      "daysUntil": 64,
+      "layoffRound": 5,
+      "totalRounds": 5
+    },
+    {
+      "company": "Merck & Co.",
+      "layoffs": 58,
+      "date": "11/14/2025",
+      "description": "58 employees affected in Rahway",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 69
+    },
+    {
+      "company": "YNAP Corporation",
+      "layoffs": 68,
+      "date": "11/15/2025",
+      "description": "68 employees affected in Mahwah",
+      "industry": "Retail",
+      "status": "scheduled",
+      "daysUntil": 70
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "11/17/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 72,
+      "layoffRound": 11,
+      "totalRounds": 12
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "11/21/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 76,
+      "layoffRound": 9,
+      "totalRounds": 14
+    },
+    {
+      "company": "JP Morgan Chase",
+      "layoffs": 58,
+      "date": "11/24/2025",
+      "description": "58 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "scheduled",
+      "daysUntil": 79
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 10,
+      "date": "11/28/2025",
+      "description": "10 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 83,
+      "layoffRound": 1,
+      "totalRounds": 6
+    },
+    {
+      "company": "PHV Corp",
+      "layoffs": 30,
+      "date": "12/1/2025",
+      "description": "30 employees affected in Bridgewater",
+      "industry": "Manufacturing",
+      "status": "scheduled",
+      "daysUntil": 86,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Essendant",
+      "layoffs": 171,
+      "date": "12/1/2025",
+      "description": "171 employees affected in Cranbury",
+      "industry": "Distribution",
+      "status": "scheduled",
+      "daysUntil": 86
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "12/5/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 90,
+      "layoffRound": 10,
+      "totalRounds": 14
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 11,
+      "date": "12/11/2025",
+      "description": "11 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 96,
+      "layoffRound": 5,
+      "totalRounds": 5
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "12/12/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 97,
+      "layoffRound": 11,
+      "totalRounds": 14
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "12/19/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 104,
+      "layoffRound": 12,
+      "totalRounds": 14
+    },
+    {
+      "company": "Kenvue",
+      "layoffs": 34,
+      "date": "12/19/2025",
+      "description": "34 employees affected in Summit",
+      "industry": "Consumer Goods",
+      "status": "scheduled",
+      "daysUntil": 104,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 17,
+      "date": "12/19/2025",
+      "description": "17 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 104,
+      "layoffRound": 3,
+      "totalRounds": 4
+    },
+    {
+      "company": "Boehringer Ingelheim Animal Health",
+      "layoffs": 45,
+      "date": "12/31/2025",
+      "description": "45 employees affected in New Brunswick",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 116,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Rocket Pharmaceuticals",
+      "layoffs": 40,
+      "date": "12/31/2025",
+      "description": "40 employees affected in Cranbury",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 116,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 10,
+      "date": "12/31/2025",
+      "description": "10 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 116,
+      "layoffRound": 2,
+      "totalRounds": 6
+    },
+    {
+      "company": "PHV Corp",
+      "layoffs": 29,
+      "date": "1/1/2026",
+      "description": "29 employees affected in Bridgewater",
+      "industry": "Manufacturing",
+      "status": "scheduled",
+      "daysUntil": 117,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "1/2/2026",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 118,
+      "layoffRound": 13,
+      "totalRounds": 14
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 17,
+      "date": "1/15/2026",
+      "description": "17 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 131,
+      "layoffRound": 4,
+      "totalRounds": 4
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 10,
+      "date": "1/19/2026",
+      "description": "10 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 135,
+      "layoffRound": 3,
+      "totalRounds": 6
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 10,
+      "date": "1/30/2026",
+      "description": "10 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 146,
+      "layoffRound": 4,
+      "totalRounds": 6
+    },
+    {
+      "company": "Panera",
+      "layoffs": 14,
+      "date": "2/14/2026",
+      "description": "14 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "scheduled",
+      "daysUntil": 161,
+      "layoffRound": 12,
+      "totalRounds": 12
+    },
+    {
+      "company": "PVH Corp.",
+      "layoffs": 51,
+      "date": "2/14/2026",
+      "description": "51 employees affected in Bridgewater",
+      "industry": "Manufacturing",
+      "status": "scheduled",
+      "daysUntil": 161
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 10,
+      "date": "3/6/2026",
+      "description": "10 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 181,
+      "layoffRound": 5,
+      "totalRounds": 6
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 35,
+      "date": "3/27/2026",
+      "description": "35 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 202,
+      "layoffRound": 14,
+      "totalRounds": 14
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 8,
+      "date": "6/26/2026",
+      "description": "8 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "scheduled",
+      "daysUntil": 293,
+      "layoffRound": 6,
+      "totalRounds": 6
+    }
+  ],
+  "recentLayoffs": [
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "9/1/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -5,
+      "layoffRound": 4,
+      "totalRounds": 14
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "8/29/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -8,
+      "layoffRound": 3,
+      "totalRounds": 14
+    },
+    {
+      "company": "Accenture",
+      "layoffs": 71,
+      "date": "8/29/2025",
+      "description": "71 employees affected in Morristown",
+      "industry": "Technology",
+      "status": "completed",
+      "daysUntil": -8
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "8/29/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "completed",
+      "daysUntil": -8,
+      "layoffRound": 4,
+      "totalRounds": 12
+    },
+    {
+      "company": "Ashland Inc.",
+      "layoffs": 19,
+      "date": "8/29/2025",
+      "description": "19 employees affected in Sayreville",
+      "industry": "Manufacturing",
+      "status": "completed",
+      "daysUntil": -8,
+      "layoffRound": 2,
+      "totalRounds": 3
+    },
+    {
+      "company": "Walmart",
+      "layoffs": 187,
+      "date": "8/22/2025",
+      "description": "187 employees affected in Hoboken",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -15
+    },
+    {
+      "company": "Valley National Bank",
+      "layoffs": 29,
+      "date": "8/22/2025",
+      "description": "29 employees affected in Morristown",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -15,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "TransAale",
+      "layoffs": 65,
+      "date": "8/15/2025",
+      "description": "65 employees affected in Cinnaminson",
+      "industry": "Transportation",
+      "status": "completed",
+      "daysUntil": -22,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Seviroli Foods",
+      "layoffs": 77,
+      "date": "8/13/2025",
+      "description": "77 employees affected in Bellmawr",
+      "industry": "Food Production",
+      "status": "completed",
+      "daysUntil": -24
+    },
+    {
+      "company": "TEKsystems",
+      "layoffs": 29,
+      "date": "8/12/2025",
+      "description": "29 employees affected in Secaucus",
+      "industry": "Technology",
+      "status": "completed",
+      "daysUntil": -25,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Ranstad US",
+      "layoffs": 236,
+      "date": "8/12/2025",
+      "description": "236 employees affected in Secaucus",
+      "industry": "Staffing",
+      "status": "completed",
+      "daysUntil": -25
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "8/11/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "completed",
+      "daysUntil": -26,
+      "layoffRound": 3,
+      "totalRounds": 12
+    },
+    {
+      "company": "JP Morgan Chase",
+      "layoffs": 63,
+      "date": "8/4/2025",
+      "description": "63 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -33
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 55,
+      "date": "8/1/2025",
+      "description": "55 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -36,
+      "layoffRound": 4,
+      "totalRounds": 4
+    },
+    {
+      "company": "Mead Johnson, RB Health, and Reckitt Benckiser",
+      "layoffs": 95,
+      "date": "8/1/2025",
+      "description": "95 employees affected in Parsippany",
+      "industry": "Consumer Goods",
+      "status": "completed",
+      "daysUntil": -36,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Ashland Inc.",
+      "layoffs": 19,
+      "date": "8/1/2025",
+      "description": "19 employees affected in Sayreville",
+      "industry": "Manufacturing",
+      "status": "completed",
+      "daysUntil": -36,
+      "layoffRound": 1,
+      "totalRounds": 3
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 14,
+      "date": "7/31/2025",
+      "description": "14 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -37,
+      "layoffRound": 4,
+      "totalRounds": 5
+    },
+    {
+      "company": "GEODIS Logistics",
+      "layoffs": 334,
+      "date": "7/31/2025",
+      "description": "334 employees affected in Monroe Township",
+      "industry": "Logistics",
+      "status": "completed",
+      "daysUntil": -37
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "7/31/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -37,
+      "layoffRound": 2,
+      "totalRounds": 14
+    },
+    {
+      "company": "Prudential",
+      "layoffs": 29,
+      "date": "7/31/2025",
+      "description": "29 employees affected in Newark",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -37,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Summit BHC New Jersey",
+      "layoffs": 96,
+      "date": "7/30/2025",
+      "description": "96 employees affected in Bridgeton",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -38
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 14,
+      "date": "7/18/2025",
+      "description": "14 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -50,
+      "layoffRound": 3,
+      "totalRounds": 5
+    },
+    {
+      "company": "BioReference Health",
+      "layoffs": 35,
+      "date": "7/14/2025",
+      "description": "35 employees affected in Elmwood Park",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -54,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "7/11/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "completed",
+      "daysUntil": -57,
+      "layoffRound": 2,
+      "totalRounds": 12
+    },
+    {
+      "company": "Dufry by Avolta",
+      "layoffs": 80,
+      "date": "7/9/2025",
+      "description": "80 employees affected in East Rutherford",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -59
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "layoffs": 39,
+      "date": "7/7/2025",
+      "description": "39 employees affected in Whippany",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -61,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 14,
+      "date": "7/3/2025",
+      "description": "14 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -65,
+      "layoffRound": 2,
+      "totalRounds": 5
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "layoffs": 14,
+      "date": "7/3/2025",
+      "description": "14 employees affected in Morris Plains",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -65,
+      "layoffRound": 4,
+      "totalRounds": 4
+    },
+    {
+      "company": "Barrette Outdoor Living, Inc",
+      "layoffs": 120,
+      "date": "7/1/2025",
+      "description": "120 employees affected in Egg Harbor City",
+      "industry": "Manufacturing",
+      "status": "completed",
+      "daysUntil": -67
+    },
+    {
+      "company": "Boehringer Ingelheim Animal Health",
+      "layoffs": 45,
+      "date": "6/30/2025",
+      "description": "45 employees affected in New Brunswick",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -68,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Brinks Home",
+      "layoffs": 61,
+      "date": "6/30/2025",
+      "description": "61 employees affected in Monmouth County",
+      "industry": "Security",
+      "status": "completed",
+      "daysUntil": -68
+    },
+    {
+      "company": "Edison Job Corps - ON HOLD",
+      "layoffs": 88,
+      "date": "6/30/2025",
+      "description": "88 employees affected in Edison",
+      "industry": "Education",
+      "status": "completed",
+      "daysUntil": -68,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Panera",
+      "layoffs": 17,
+      "date": "6/27/2025",
+      "description": "17 employees affected in Fairfield",
+      "industry": "Food Service",
+      "status": "completed",
+      "daysUntil": -71,
+      "layoffRound": 1,
+      "totalRounds": 12
+    },
+    {
+      "company": "USA DBA Charwells",
+      "layoffs": 73,
+      "date": "6/27/2025",
+      "description": "73 employees affected in Orange",
+      "industry": "Manufacturing",
+      "status": "completed",
+      "daysUntil": -71
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 3,
+      "date": "6/26/2025",
+      "description": "3 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -72,
+      "layoffRound": 8,
+      "totalRounds": 8
+    },
+    {
+      "company": "Forever 21",
+      "layoffs": 29,
+      "date": "6/25/2025",
+      "description": "29 employees affected in Multiple NJ cities",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -73,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 7,
+      "date": "6/25/2025",
+      "description": "7 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -73,
+      "layoffRound": 7,
+      "totalRounds": 8
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "layoffs": 39,
+      "date": "6/23/2025",
+      "description": "39 employees affected in Whippany",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -75,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 7,
+      "date": "6/23/2025",
+      "description": "7 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -75,
+      "layoffRound": 6,
+      "totalRounds": 8
+    },
+    {
+      "company": "JP Morgan Chase Bank",
+      "layoffs": 145,
+      "date": "6/23/2025",
+      "description": "145 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -75
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 56,
+      "date": "6/20/2025",
+      "description": "56 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -78,
+      "layoffRound": 3,
+      "totalRounds": 4
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 7,
+      "date": "6/16/2025",
+      "description": "7 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -82,
+      "layoffRound": 5,
+      "totalRounds": 8
+    },
+    {
+      "company": "Walmart",
+      "layoffs": 481,
+      "date": "6/13/2025",
+      "description": "481 employees affected in Hoboken",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -85
+    },
+    {
+      "company": "Novartis",
+      "layoffs": 214,
+      "date": "6/13/2025",
+      "description": "214 employees affected in East Hanover",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -85,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Kinkisharyo International",
+      "layoffs": 72,
+      "date": "6/13/2025",
+      "description": "72 employees affected in Jersey City",
+      "industry": "Manufacturing",
+      "status": "completed",
+      "daysUntil": -85
+    },
+    {
+      "company": "Valley National Bank",
+      "layoffs": 30,
+      "date": "6/13/2025",
+      "description": "30 employees affected in Morristown",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -85,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "JoAnn Stores Support Center",
+      "layoffs": 131,
+      "date": "6/12/2025",
+      "description": "131 employees affected in Multiple NJ Counties",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -86,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Forever 21",
+      "layoffs": 30,
+      "date": "6/11/2025",
+      "description": "30 employees affected in Multiple NJ cities",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -87,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 56,
+      "date": "6/6/2025",
+      "description": "56 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -92,
+      "layoffRound": 2,
+      "totalRounds": 4
+    },
+    {
+      "company": "Edison Job Corps - ON HOLD",
+      "layoffs": 88,
+      "date": "6/6/2025",
+      "description": "88 employees affected in Edison",
+      "industry": "Education",
+      "status": "completed",
+      "daysUntil": -92,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 7,
+      "date": "6/5/2025",
+      "description": "7 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -93,
+      "layoffRound": 4,
+      "totalRounds": 8
+    },
+    {
+      "company": "Rite Aid",
+      "layoffs": 1122,
+      "date": "6/4/2025",
+      "description": "1122 employees affected in Throughout NJ",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -94
+    },
+    {
+      "company": "Organon",
+      "layoffs": 31,
+      "date": "5/31/2025",
+      "description": "31 employees affected in Jersey City",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -98,
+      "layoffRound": 3,
+      "totalRounds": 3
+    },
+    {
+      "company": "Eisai",
+      "layoffs": 12,
+      "date": "5/30/2025",
+      "description": "12 employees affected in Nutley",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -99,
+      "layoffRound": 4,
+      "totalRounds": 4
+    },
+    {
+      "company": "Organon",
+      "layoffs": 31,
+      "date": "5/30/2025",
+      "description": "31 employees affected in Jersey City",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -99,
+      "layoffRound": 2,
+      "totalRounds": 3
+    },
+    {
+      "company": "JoAnn Stores Support Center",
+      "layoffs": 131,
+      "date": "5/29/2025",
+      "description": "131 employees affected in Multiple NJ Counties",
+      "industry": "Retail",
+      "status": "completed",
+      "daysUntil": -100,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "BetMGM",
+      "layoffs": 83,
+      "date": "5/27/2025",
+      "description": "83 employees affected in Jersey City",
+      "industry": "Gaming",
+      "status": "completed",
+      "daysUntil": -102
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 56,
+      "date": "5/22/2025",
+      "description": "56 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -107,
+      "layoffRound": 1,
+      "totalRounds": 4
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 7,
+      "date": "5/19/2025",
+      "description": "7 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -110,
+      "layoffRound": 3,
+      "totalRounds": 8
+    },
+    {
+      "company": "GMRI Inc. T/A Bahama Breeze",
+      "layoffs": 327,
+      "date": "5/15/2025",
+      "description": "327 employees affected in Paramus",
+      "industry": "Food Service",
+      "status": "completed",
+      "daysUntil": -114
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 37,
+      "date": "5/9/2025",
+      "description": "37 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -120,
+      "layoffRound": 1,
+      "totalRounds": 14
+    },
+    {
+      "company": "JP Morgan Chase Bank",
+      "layoffs": 121,
+      "date": "5/5/2025",
+      "description": "121 employees affected in Jersey City",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -124
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "layoffs": 34,
+      "date": "5/1/2025",
+      "description": "34 employees affected in Whippany",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -128,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Kyowa Kirin, Inc.",
+      "layoffs": 52,
+      "date": "5/1/2025",
+      "description": "52 employees affected in Princeton",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -128
+    },
+    {
+      "company": "Eisai",
+      "layoffs": 15,
+      "date": "4/30/2025",
+      "description": "15 employees affected in Nutley",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -129,
+      "layoffRound": 3,
+      "totalRounds": 4
+    },
+    {
+      "company": "Organon",
+      "layoffs": 31,
+      "date": "4/30/2025",
+      "description": "31 employees affected in Jersey City",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -129,
+      "layoffRound": 1,
+      "totalRounds": 3
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 7,
+      "date": "4/29/2025",
+      "description": "7 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -130,
+      "layoffRound": 2,
+      "totalRounds": 8
+    },
+    {
+      "company": "GEODIS Logistics",
+      "layoffs": 92,
+      "date": "4/27/2025",
+      "description": "92 employees affected in Monroe Township",
+      "industry": "Logistics",
+      "status": "completed",
+      "daysUntil": -132
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "layoffs": 14,
+      "date": "4/24/2025",
+      "description": "14 employees affected in Lawrence Twp",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -135,
+      "layoffRound": 1,
+      "totalRounds": 5
+    },
+    {
+      "company": "Optum Services",
+      "layoffs": 71,
+      "date": "4/23/2025",
+      "description": "71 employees affected in Basking Ridge",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -136
+    },
+    {
+      "company": "Whitsons Food Service",
+      "layoffs": 66,
+      "date": "4/18/2025",
+      "description": "66 employees affected in Edison",
+      "industry": "Food Service",
+      "status": "completed",
+      "daysUntil": -141
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "layoffs": 35,
+      "date": "4/16/2025",
+      "description": "35 employees affected in Whippany",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -143,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "layoffs": 16,
+      "date": "4/12/2025",
+      "description": "16 employees affected in Morris Plains",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -147,
+      "layoffRound": 3,
+      "totalRounds": 4
+    },
+    {
+      "company": "Eisai",
+      "layoffs": 15,
+      "date": "4/7/2025",
+      "description": "15 employees affected in Nutley",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -152,
+      "layoffRound": 2,
+      "totalRounds": 4
+    },
+    {
+      "company": "Ready Pac Produce",
+      "layoffs": 75,
+      "date": "4/1/2025",
+      "description": "75 employees affected in Florence",
+      "industry": "Food Production",
+      "status": "completed",
+      "daysUntil": -158
+    },
+    {
+      "company": "Eisai",
+      "layoffs": 15,
+      "date": "3/31/2025",
+      "description": "15 employees affected in Nutley",
+      "industry": "Pharmaceuticals",
+      "status": "completed",
+      "daysUntil": -159,
+      "layoffRound": 1,
+      "totalRounds": 4
+    },
+    {
+      "company": "TD Bank N.A.",
+      "layoffs": 7,
+      "date": "3/31/2025",
+      "description": "7 employees affected in Cherry Hill",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -159,
+      "layoffRound": 1,
+      "totalRounds": 8
+    },
+    {
+      "company": "BioReference Health",
+      "layoffs": 42,
+      "date": "3/31/2025",
+      "description": "42 employees affected in Elmwood Park",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -159,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "layoffs": 16,
+      "date": "3/29/2025",
+      "description": "16 employees affected in Morris Plains",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -161,
+      "layoffRound": 2,
+      "totalRounds": 4
+    },
+    {
+      "company": "UBS",
+      "layoffs": 25,
+      "date": "3/27/2025",
+      "description": "25 employees affected in Weehawken",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -163,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "UBS",
+      "layoffs": 25,
+      "date": "3/25/2025",
+      "description": "25 employees affected in Weehawken",
+      "industry": "Financial Services",
+      "status": "completed",
+      "daysUntil": -165,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "layoffs": 16,
+      "date": "3/15/2025",
+      "description": "16 employees affected in Morris Plains",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -175,
+      "layoffRound": 1,
+      "totalRounds": 4
+    },
+    {
+      "company": "Henry Bayonne LLC",
+      "layoffs": 84,
+      "date": "3/13/2025",
+      "description": "84 employees affected in Bayonne",
+      "industry": "Manufacturing",
+      "status": "completed",
+      "daysUntil": -177
+    },
+    {
+      "company": "Henry RAC Holding Corp",
+      "layoffs": 62,
+      "date": "3/13/2025",
+      "description": "62 employees affected in Bayonne",
+      "industry": "Manufacturing",
+      "status": "completed",
+      "daysUntil": -177
+    },
+    {
+      "company": "Planitro",
+      "layoffs": 100,
+      "date": "2/11/2025",
+      "description": "100 employees affected in Denville",
+      "industry": "Technology",
+      "status": "completed",
+      "daysUntil": -207
+    },
+    {
+      "company": "RCHP (Reformed Church of Highland Park Affordable Housing Corporation)",
+      "layoffs": 195,
+      "date": "2/10/2025",
+      "description": "195 employees affected in Highland Park",
+      "industry": "Non-Profit",
+      "status": "completed",
+      "daysUntil": -208
+    },
+    {
+      "company": "CWS (Church World Service, Inc.)",
+      "layoffs": 39,
+      "date": "2/3/2025",
+      "description": "39 employees affected in Jersey City",
+      "industry": "Non-Profit",
+      "status": "completed",
+      "daysUntil": -215,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "CWS (Church World Service, Inc.)",
+      "layoffs": 40,
+      "date": "1/31/2025",
+      "description": "40 employees affected in Jersey City",
+      "industry": "Non-Profit",
+      "status": "completed",
+      "daysUntil": -218,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "BioReference Health",
+      "layoffs": 42,
+      "date": "1/1/2025",
+      "description": "42 employees affected in Elmwood Park",
+      "industry": "Healthcare",
+      "status": "completed",
+      "daysUntil": -248,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Mead Johnson, RB Health, and Reckitt Benckiser",
+      "layoffs": 95,
+      "date": "9/8/2024",
+      "description": "95 employees affected in Parsippany",
+      "industry": "Consumer Goods",
+      "status": "completed",
+      "daysUntil": -363,
+      "layoffRound": 1,
+      "totalRounds": 2
+    }
+  ],
+  "currentLayoffs": [],
+  "topCompanies": [
+    {
+      "name": "Rite Aid",
+      "layoffs": 1122,
+      "industry": "Retail",
+      "city": "Throughout NJ",
+      "rounds": 1
+    },
+    {
+      "name": "Bristol Myers Squibb (BMS)",
+      "layoffs": 874,
+      "industry": "Pharmaceuticals",
+      "city": "Lawrence Twp",
+      "rounds": 27
+    },
+    {
+      "name": "Walmart",
+      "layoffs": 668,
+      "industry": "Retail",
+      "city": "Hoboken",
+      "rounds": 2
+    },
+    {
+      "name": "Novartis",
+      "layoffs": 485,
+      "industry": "Pharmaceuticals",
+      "city": "East Hanover",
+      "rounds": 8
+    },
+    {
+      "name": "GEODIS Logistics",
+      "layoffs": 426,
+      "industry": "Logistics",
+      "city": "Monroe Township",
+      "rounds": 2
+    },
+    {
+      "name": "GMRI Inc. T/A Bahama Breeze",
+      "layoffs": 327,
+      "industry": "Food Service",
+      "city": "Paramus",
+      "rounds": 1
+    },
+    {
+      "name": "KRP Transport",
+      "layoffs": 298,
+      "industry": "Transportation",
+      "city": "Burlington",
+      "rounds": 1
+    },
+    {
+      "name": "JP Morgan Chase Bank",
+      "layoffs": 266,
+      "industry": "Financial Services",
+      "city": "Jersey City",
+      "rounds": 2
+    },
+    {
+      "name": "JoAnn Stores Support Center",
+      "layoffs": 262,
+      "industry": "Retail",
+      "city": "Multiple NJ Counties",
+      "rounds": 2
+    },
+    {
+      "name": "Ranstad US",
+      "layoffs": 236,
+      "industry": "Staffing",
+      "city": "Secaucus",
+      "rounds": 1
+    },
+    {
+      "name": "Panera",
+      "layoffs": 201,
+      "industry": "Food Service",
+      "city": "Fairfield",
+      "rounds": 12
+    },
+    {
+      "name": "RCHP (Reformed Church of Highland Park Affordable Housing Corporation)",
+      "layoffs": 195,
+      "industry": "Non-Profit",
+      "city": "Highland Park",
+      "rounds": 1
+    },
+    {
+      "name": "Mead Johnson, RB Health, and Reckitt Benckiser",
+      "layoffs": 190,
+      "industry": "Consumer Goods",
+      "city": "Parsippany",
+      "rounds": 2
+    },
+    {
+      "name": "Edison Job Corps - ON HOLD",
+      "layoffs": 176,
+      "industry": "Education",
+      "city": "Edison",
+      "rounds": 2
+    },
+    {
+      "name": "Essendant",
+      "layoffs": 171,
+      "industry": "Distribution",
+      "city": "Cranbury",
+      "rounds": 1
+    }
+  ],
+  "rawData": [
+    {
+      "company": "Ready Pac Produce",
+      "city": "Florence",
+      "month": "January",
+      "effectiveDate": "2025-04-01T04:00:00.000Z",
+      "workforceAffected": 75,
+      "industry": "Food Production",
+      "postedDate": "2025-01-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -158
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "city": "Whippany",
+      "month": "January",
+      "effectiveDate": "2025-04-16T04:00:00.000Z",
+      "workforceAffected": 35,
+      "industry": "Financial Services",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-01-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -143
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "city": "Whippany",
+      "month": "January",
+      "effectiveDate": "2025-05-01T04:00:00.000Z",
+      "workforceAffected": 34,
+      "industry": "Financial Services",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-01-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -128
+    },
+    {
+      "company": "Optum Services",
+      "city": "Basking Ridge",
+      "month": "January",
+      "effectiveDate": "2025-04-23T04:00:00.000Z",
+      "workforceAffected": 71,
+      "industry": "Healthcare",
+      "postedDate": "2025-01-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -136
+    },
+    {
+      "company": "GEODIS Logistics",
+      "city": "Monroe Township",
+      "month": "January",
+      "effectiveDate": "2025-04-27T04:00:00.000Z",
+      "workforceAffected": 92,
+      "industry": "Logistics",
+      "postedDate": "2025-01-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -132
+    },
+    {
+      "company": "Kyowa Kirin, Inc.",
+      "city": "Princeton",
+      "month": "February",
+      "effectiveDate": "2025-05-01T04:00:00.000Z",
+      "workforceAffected": 52,
+      "industry": "Pharmaceuticals",
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -128
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-04-24T04:00:00.000Z",
+      "workforceAffected": 14,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 5,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -135
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-07-03T04:00:00.000Z",
+      "workforceAffected": 14,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 5,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -65
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-07-18T04:00:00.000Z",
+      "workforceAffected": 14,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 3,
+      "totalRounds": 5,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -50
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-07-31T04:00:00.000Z",
+      "workforceAffected": 14,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 4,
+      "totalRounds": 5,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -37
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-12-11T05:00:00.000Z",
+      "workforceAffected": 11,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 5,
+      "totalRounds": 5,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 96
+    },
+    {
+      "company": "Walmart",
+      "city": "Hoboken",
+      "month": "February",
+      "effectiveDate": "2025-06-13T04:00:00.000Z",
+      "workforceAffected": 481,
+      "industry": "Retail",
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -85
+    },
+    {
+      "company": "CWS (Church World Service, Inc.)",
+      "city": "Jersey City",
+      "month": "February",
+      "effectiveDate": "2025-01-31T05:00:00.000Z",
+      "workforceAffected": 40,
+      "industry": "Non-Profit",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -218
+    },
+    {
+      "company": "CWS (Church World Service, Inc.)",
+      "city": "Jersey City",
+      "month": "February",
+      "effectiveDate": "2025-02-03T05:00:00.000Z",
+      "workforceAffected": 39,
+      "industry": "Non-Profit",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -215
+    },
+    {
+      "company": "RCHP (Reformed Church of Highland Park Affordable Housing Corporation)",
+      "city": "Highland Park",
+      "month": "February",
+      "effectiveDate": "2025-02-10T05:00:00.000Z",
+      "workforceAffected": 195,
+      "industry": "Non-Profit",
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -208
+    },
+    {
+      "company": "Planitro",
+      "city": "Denville",
+      "month": "February",
+      "effectiveDate": "2025-02-11T05:00:00.000Z",
+      "workforceAffected": 100,
+      "industry": "Technology",
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -207
+    },
+    {
+      "company": "Boehringer Ingelheim Animal Health",
+      "city": "New Brunswick",
+      "month": "February",
+      "effectiveDate": "2025-06-30T04:00:00.000Z",
+      "workforceAffected": 45,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -68
+    },
+    {
+      "company": "Boehringer Ingelheim Animal Health",
+      "city": "New Brunswick",
+      "month": "February",
+      "effectiveDate": "2025-12-31T05:00:00.000Z",
+      "workforceAffected": 45,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 116
+    },
+    {
+      "company": "JP Morgan Chase Bank",
+      "city": "Jersey City",
+      "month": "February",
+      "effectiveDate": "2025-05-05T04:00:00.000Z",
+      "workforceAffected": 121,
+      "industry": "Financial Services",
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -124
+    },
+    {
+      "company": "Eisai",
+      "city": "Nutley",
+      "month": "February",
+      "effectiveDate": "2025-03-31T04:00:00.000Z",
+      "workforceAffected": 15,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -159
+    },
+    {
+      "company": "Eisai",
+      "city": "Nutley",
+      "month": "February",
+      "effectiveDate": "2025-04-07T04:00:00.000Z",
+      "workforceAffected": 15,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -152
+    },
+    {
+      "company": "Eisai",
+      "city": "Nutley",
+      "month": "February",
+      "effectiveDate": "2025-04-30T04:00:00.000Z",
+      "workforceAffected": 15,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 3,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -129
+    },
+    {
+      "company": "Eisai",
+      "city": "Nutley",
+      "month": "February",
+      "effectiveDate": "2025-05-30T04:00:00.000Z",
+      "workforceAffected": 12,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 4,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -99
+    },
+    {
+      "company": "BetMGM",
+      "city": "Jersey City",
+      "month": "February",
+      "effectiveDate": "2025-05-27T04:00:00.000Z",
+      "workforceAffected": 83,
+      "industry": "Gaming",
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -102
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-05-22T04:00:00.000Z",
+      "workforceAffected": 56,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -107
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-06-06T04:00:00.000Z",
+      "workforceAffected": 56,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -92
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-06-20T04:00:00.000Z",
+      "workforceAffected": 56,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 3,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -78
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "February",
+      "effectiveDate": "2025-08-01T04:00:00.000Z",
+      "workforceAffected": 55,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 4,
+      "totalRounds": 4,
+      "postedDate": "2025-02-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -36
+    },
+    {
+      "company": "JoAnn Stores Support Center",
+      "city": "Multiple NJ Counties",
+      "month": "March",
+      "effectiveDate": "2025-05-29T04:00:00.000Z",
+      "workforceAffected": 131,
+      "industry": "Retail",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -100
+    },
+    {
+      "company": "JoAnn Stores Support Center",
+      "city": "Multiple NJ Counties",
+      "month": "March",
+      "effectiveDate": "2025-06-12T04:00:00.000Z",
+      "workforceAffected": 131,
+      "industry": "Retail",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -86
+    },
+    {
+      "company": "GEODIS Logistics",
+      "city": "Monroe Township",
+      "month": "March",
+      "effectiveDate": "2025-07-31T04:00:00.000Z",
+      "workforceAffected": 334,
+      "industry": "Logistics",
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -37
+    },
+    {
+      "company": "Henry Bayonne LLC",
+      "city": "Bayonne",
+      "month": "March",
+      "effectiveDate": "2025-03-13T04:00:00.000Z",
+      "workforceAffected": 84,
+      "industry": "Manufacturing",
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -177
+    },
+    {
+      "company": "Henry RAC Holding Corp",
+      "city": "Bayonne",
+      "month": "March",
+      "effectiveDate": "2025-03-13T04:00:00.000Z",
+      "workforceAffected": 62,
+      "industry": "Manufacturing",
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -177
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "March",
+      "effectiveDate": "2025-06-13T04:00:00.000Z",
+      "workforceAffected": 214,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -85
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "March",
+      "effectiveDate": "2025-10-24T04:00:00.000Z",
+      "workforceAffected": 213,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 48
+    },
+    {
+      "company": "Forever 21",
+      "city": "Multiple NJ cities",
+      "month": "March",
+      "effectiveDate": "2025-06-11T04:00:00.000Z",
+      "workforceAffected": 30,
+      "industry": "Retail",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -87
+    },
+    {
+      "company": "Forever 21",
+      "city": "Multiple NJ cities",
+      "month": "March",
+      "effectiveDate": "2025-06-25T04:00:00.000Z",
+      "workforceAffected": 29,
+      "industry": "Retail",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -73
+    },
+    {
+      "company": "Brinks Home",
+      "city": "Monmouth County",
+      "month": "March",
+      "effectiveDate": "2025-06-30T04:00:00.000Z",
+      "workforceAffected": 61,
+      "industry": "Security",
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -68
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "city": "Whippany",
+      "month": "March",
+      "effectiveDate": "2025-06-23T04:00:00.000Z",
+      "workforceAffected": 39,
+      "industry": "Financial Services",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -75
+    },
+    {
+      "company": "Barclays Services Corporation",
+      "city": "Whippany",
+      "month": "March",
+      "effectiveDate": "2025-07-07T04:00:00.000Z",
+      "workforceAffected": 39,
+      "industry": "Financial Services",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -61
+    },
+    {
+      "company": "UBS",
+      "city": "Weehawken",
+      "month": "March",
+      "effectiveDate": "2025-03-25T04:00:00.000Z",
+      "workforceAffected": 25,
+      "industry": "Financial Services",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -165
+    },
+    {
+      "company": "UBS",
+      "city": "Weehawken",
+      "month": "March",
+      "effectiveDate": "2025-03-27T04:00:00.000Z",
+      "workforceAffected": 25,
+      "industry": "Financial Services",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -163
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-03-31T04:00:00.000Z",
+      "workforceAffected": 7,
+      "industry": "Financial Services",
+      "layoffRound": 1,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -159
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-04-29T04:00:00.000Z",
+      "workforceAffected": 7,
+      "industry": "Financial Services",
+      "layoffRound": 2,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -130
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-05-19T04:00:00.000Z",
+      "workforceAffected": 7,
+      "industry": "Financial Services",
+      "layoffRound": 3,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -110
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-06-05T04:00:00.000Z",
+      "workforceAffected": 7,
+      "industry": "Financial Services",
+      "layoffRound": 4,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -93
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-06-16T04:00:00.000Z",
+      "workforceAffected": 7,
+      "industry": "Financial Services",
+      "layoffRound": 5,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -82
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-06-23T04:00:00.000Z",
+      "workforceAffected": 7,
+      "industry": "Financial Services",
+      "layoffRound": 6,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -75
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-06-25T04:00:00.000Z",
+      "workforceAffected": 7,
+      "industry": "Financial Services",
+      "layoffRound": 7,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -73
+    },
+    {
+      "company": "TD Bank N.A.",
+      "city": "Cherry Hill",
+      "month": "March",
+      "effectiveDate": "2025-06-26T04:00:00.000Z",
+      "workforceAffected": 3,
+      "industry": "Financial Services",
+      "layoffRound": 8,
+      "totalRounds": 8,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -72
+    },
+    {
+      "company": "BioReference Health",
+      "city": "Elmwood Park",
+      "month": "March",
+      "effectiveDate": "2025-01-01T05:00:00.000Z",
+      "workforceAffected": 42,
+      "industry": "Healthcare",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -248
+    },
+    {
+      "company": "BioReference Health",
+      "city": "Elmwood Park",
+      "month": "March",
+      "effectiveDate": "2025-03-31T04:00:00.000Z",
+      "workforceAffected": 42,
+      "industry": "Healthcare",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -159
+    },
+    {
+      "company": "Organon",
+      "city": "Jersey City",
+      "month": "March",
+      "effectiveDate": "2025-04-30T04:00:00.000Z",
+      "workforceAffected": 31,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 3,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -129
+    },
+    {
+      "company": "Organon",
+      "city": "Jersey City",
+      "month": "March",
+      "effectiveDate": "2025-05-30T04:00:00.000Z",
+      "workforceAffected": 31,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 3,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -99
+    },
+    {
+      "company": "Organon",
+      "city": "Jersey City",
+      "month": "March",
+      "effectiveDate": "2025-05-31T04:00:00.000Z",
+      "workforceAffected": 31,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 3,
+      "totalRounds": 3,
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -98
+    },
+    {
+      "company": "Barrette Outdoor Living, Inc",
+      "city": "Egg Harbor City",
+      "month": "March",
+      "effectiveDate": "2025-07-01T04:00:00.000Z",
+      "workforceAffected": 120,
+      "industry": "Manufacturing",
+      "postedDate": "2025-03-01T05:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -67
+    },
+    {
+      "company": "JP Morgan Chase Bank",
+      "city": "Jersey City",
+      "month": "April",
+      "effectiveDate": "2025-06-23T04:00:00.000Z",
+      "workforceAffected": 145,
+      "industry": "Financial Services",
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -75
+    },
+    {
+      "company": "Mead Johnson, RB Health, and Reckitt Benckiser",
+      "city": "Parsippany",
+      "month": "April",
+      "effectiveDate": "2024-09-08T04:00:00.000Z",
+      "workforceAffected": 95,
+      "industry": "Consumer Goods",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -363
+    },
+    {
+      "company": "Mead Johnson, RB Health, and Reckitt Benckiser",
+      "city": "Parsippany",
+      "month": "April",
+      "effectiveDate": "2025-08-01T04:00:00.000Z",
+      "workforceAffected": 95,
+      "industry": "Consumer Goods",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -36
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "city": "Morris Plains",
+      "month": "April",
+      "effectiveDate": "2025-03-15T04:00:00.000Z",
+      "workforceAffected": 16,
+      "industry": "Healthcare",
+      "layoffRound": 1,
+      "totalRounds": 4,
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -175
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "city": "Morris Plains",
+      "month": "April",
+      "effectiveDate": "2025-03-29T04:00:00.000Z",
+      "workforceAffected": 16,
+      "industry": "Healthcare",
+      "layoffRound": 2,
+      "totalRounds": 4,
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -161
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "city": "Morris Plains",
+      "month": "April",
+      "effectiveDate": "2025-04-12T04:00:00.000Z",
+      "workforceAffected": 16,
+      "industry": "Healthcare",
+      "layoffRound": 3,
+      "totalRounds": 4,
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -147
+    },
+    {
+      "company": "Cigna Evernorth Services, Inc.",
+      "city": "Morris Plains",
+      "month": "April",
+      "effectiveDate": "2025-07-03T04:00:00.000Z",
+      "workforceAffected": 14,
+      "industry": "Healthcare",
+      "layoffRound": 4,
+      "totalRounds": 4,
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -65
+    },
+    {
+      "company": "Dufry by Avolta",
+      "city": "East Rutherford",
+      "month": "April",
+      "effectiveDate": "2025-07-09T04:00:00.000Z",
+      "workforceAffected": 80,
+      "industry": "Retail",
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -59
+    },
+    {
+      "company": "Whitsons Food Service",
+      "city": "Edison",
+      "month": "April",
+      "effectiveDate": "2025-04-18T04:00:00.000Z",
+      "workforceAffected": 66,
+      "industry": "Food Service",
+      "postedDate": "2025-04-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -141
+    },
+    {
+      "company": "Summit BHC New Jersey",
+      "city": "Bridgeton",
+      "month": "May",
+      "effectiveDate": "2025-07-30T04:00:00.000Z",
+      "workforceAffected": 96,
+      "industry": "Healthcare",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -38
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-05-09T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -120
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-07-31T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -37
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-08-29T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 3,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -8
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-09-01T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 4,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -5
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-09-30T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 5,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 24
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-10-03T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 6,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 27
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-10-10T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 7,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 34
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-10-24T04:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 8,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 48
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-11-21T05:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 9,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 76
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-12-05T05:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 10,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 90
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-12-12T05:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 11,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 97
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2025-12-19T05:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 12,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 104
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2026-01-02T05:00:00.000Z",
+      "workforceAffected": 37,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 13,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 118
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "May",
+      "effectiveDate": "2026-03-27T04:00:00.000Z",
+      "workforceAffected": 35,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 14,
+      "totalRounds": 14,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 202
+    },
+    {
+      "company": "Rite Aid",
+      "city": "Throughout NJ",
+      "month": "May",
+      "effectiveDate": "2025-06-04T04:00:00.000Z",
+      "workforceAffected": 1122,
+      "industry": "Retail",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -94
+    },
+    {
+      "company": "JP Morgan Chase",
+      "city": "Jersey City",
+      "month": "May",
+      "effectiveDate": "2025-08-04T04:00:00.000Z",
+      "workforceAffected": 63,
+      "industry": "Financial Services",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -33
+    },
+    {
+      "company": "PHV Corp",
+      "city": "Bridgewater",
+      "month": "May",
+      "effectiveDate": "2025-12-01T05:00:00.000Z",
+      "workforceAffected": 30,
+      "industry": "Manufacturing",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 86
+    },
+    {
+      "company": "PHV Corp",
+      "city": "Bridgewater",
+      "month": "May",
+      "effectiveDate": "2026-01-01T05:00:00.000Z",
+      "workforceAffected": 29,
+      "industry": "Manufacturing",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 117
+    },
+    {
+      "company": "TEKsystems",
+      "city": "Secaucus",
+      "month": "May",
+      "effectiveDate": "2025-08-12T04:00:00.000Z",
+      "workforceAffected": 29,
+      "industry": "Technology",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -25
+    },
+    {
+      "company": "TEKsystems",
+      "city": "Secaucus",
+      "month": "May",
+      "effectiveDate": "2025-11-07T05:00:00.000Z",
+      "workforceAffected": 29,
+      "industry": "Technology",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 62
+    },
+    {
+      "company": "Accenture",
+      "city": "Morristown",
+      "month": "May",
+      "effectiveDate": "2025-08-29T04:00:00.000Z",
+      "workforceAffected": 71,
+      "industry": "Technology",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -8
+    },
+    {
+      "company": "Seviroli Foods",
+      "city": "Bellmawr",
+      "month": "May",
+      "effectiveDate": "2025-08-13T04:00:00.000Z",
+      "workforceAffected": 77,
+      "industry": "Food Production",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -24
+    },
+    {
+      "company": "GMRI Inc. T/A Bahama Breeze",
+      "city": "Paramus",
+      "month": "May",
+      "effectiveDate": "2025-05-15T04:00:00.000Z",
+      "workforceAffected": 327,
+      "industry": "Food Service",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -114
+    },
+    {
+      "company": "Kinkisharyo International",
+      "city": "Jersey City",
+      "month": "May",
+      "effectiveDate": "2025-06-13T04:00:00.000Z",
+      "workforceAffected": 72,
+      "industry": "Manufacturing",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -85
+    },
+    {
+      "company": "TransAale",
+      "city": "Cinnaminson",
+      "month": "May",
+      "effectiveDate": "2025-08-15T04:00:00.000Z",
+      "workforceAffected": 65,
+      "industry": "Transportation",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -22
+    },
+    {
+      "company": "TransAale",
+      "city": "Cinnaminson",
+      "month": "May",
+      "effectiveDate": "2025-09-29T04:00:00.000Z",
+      "workforceAffected": 64,
+      "industry": "Transportation",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 23
+    },
+    {
+      "company": "Walmart",
+      "city": "Hoboken",
+      "month": "May",
+      "effectiveDate": "2025-08-22T04:00:00.000Z",
+      "workforceAffected": 187,
+      "industry": "Retail",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -15
+    },
+    {
+      "company": "Ranstad US",
+      "city": "Secaucus",
+      "month": "May",
+      "effectiveDate": "2025-08-12T04:00:00.000Z",
+      "workforceAffected": 236,
+      "industry": "Staffing",
+      "postedDate": "2025-05-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -25
+    },
+    {
+      "company": "Edison Job Corps - ON HOLD",
+      "city": "Edison",
+      "month": "June",
+      "effectiveDate": "2025-06-06T04:00:00.000Z",
+      "workforceAffected": 88,
+      "industry": "Education",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -92
+    },
+    {
+      "company": "Edison Job Corps - ON HOLD",
+      "city": "Edison",
+      "month": "June",
+      "effectiveDate": "2025-06-30T04:00:00.000Z",
+      "workforceAffected": 88,
+      "industry": "Education",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -68
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-06-27T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 1,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -71
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-07-11T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 2,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -57
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-08-11T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 3,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -26
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-08-29T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 4,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -8
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-09-08T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 5,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 2
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-09-10T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 6,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 4
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-09-11T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 7,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 5
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-09-12T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 8,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 6
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-10-31T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 9,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 55
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-11-01T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 10,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 56
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2025-11-17T05:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Food Service",
+      "layoffRound": 11,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 72
+    },
+    {
+      "company": "Panera",
+      "city": "Fairfield",
+      "month": "June",
+      "effectiveDate": "2026-02-14T05:00:00.000Z",
+      "workforceAffected": 14,
+      "industry": "Food Service",
+      "layoffRound": 12,
+      "totalRounds": 12,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 161
+    },
+    {
+      "company": "PVH Corp.",
+      "city": "Bridgewater",
+      "month": "June",
+      "effectiveDate": "2026-02-14T05:00:00.000Z",
+      "workforceAffected": 51,
+      "industry": "Manufacturing",
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 161
+    },
+    {
+      "company": "KRP Transport",
+      "city": "Burlington",
+      "month": "June",
+      "effectiveDate": "2025-09-15T04:00:00.000Z",
+      "workforceAffected": 298,
+      "industry": "Transportation",
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 9
+    },
+    {
+      "company": "USA DBA Charwells",
+      "city": "Orange",
+      "month": "June",
+      "effectiveDate": "2025-06-27T04:00:00.000Z",
+      "workforceAffected": 73,
+      "industry": "Manufacturing",
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -71
+    },
+    {
+      "company": "At Home",
+      "city": "Princeton, Ledgewood, Middletown Township",
+      "month": "June",
+      "effectiveDate": "2025-09-30T04:00:00.000Z",
+      "workforceAffected": 77,
+      "industry": "Retail",
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 24
+    },
+    {
+      "company": "Kenvue",
+      "city": "Summit",
+      "month": "June",
+      "effectiveDate": "2025-10-10T04:00:00.000Z",
+      "workforceAffected": 35,
+      "industry": "Consumer Goods",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 34
+    },
+    {
+      "company": "Kenvue",
+      "city": "Summit",
+      "month": "June",
+      "effectiveDate": "2025-12-19T05:00:00.000Z",
+      "workforceAffected": 34,
+      "industry": "Consumer Goods",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 104
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "June",
+      "effectiveDate": "2025-09-25T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 4,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 19
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "June",
+      "effectiveDate": "2025-10-24T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 4,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 48
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "June",
+      "effectiveDate": "2025-12-19T05:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 3,
+      "totalRounds": 4,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 104
+    },
+    {
+      "company": "Bristol Myers Squibb (BMS)",
+      "city": "Lawrence Twp",
+      "month": "June",
+      "effectiveDate": "2026-01-15T05:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 4,
+      "totalRounds": 4,
+      "postedDate": "2025-06-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 131
+    },
+    {
+      "company": "Ashland Inc.",
+      "city": "Sayreville",
+      "month": "July",
+      "effectiveDate": "2025-08-01T04:00:00.000Z",
+      "workforceAffected": 19,
+      "industry": "Manufacturing",
+      "layoffRound": 1,
+      "totalRounds": 3,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -36
+    },
+    {
+      "company": "Ashland Inc.",
+      "city": "Sayreville",
+      "month": "July",
+      "effectiveDate": "2025-08-29T04:00:00.000Z",
+      "workforceAffected": 19,
+      "industry": "Manufacturing",
+      "layoffRound": 2,
+      "totalRounds": 3,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -8
+    },
+    {
+      "company": "Ashland Inc.",
+      "city": "Sayreville",
+      "month": "July",
+      "effectiveDate": "2025-09-30T04:00:00.000Z",
+      "workforceAffected": 17,
+      "industry": "Manufacturing",
+      "layoffRound": 3,
+      "totalRounds": 3,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 24
+    },
+    {
+      "company": "Prudential",
+      "city": "Newark",
+      "month": "July",
+      "effectiveDate": "2025-07-31T04:00:00.000Z",
+      "workforceAffected": 29,
+      "industry": "Financial Services",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -37
+    },
+    {
+      "company": "Prudential",
+      "city": "Newark",
+      "month": "July",
+      "effectiveDate": "2025-10-18T04:00:00.000Z",
+      "workforceAffected": 28,
+      "industry": "Financial Services",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 42
+    },
+    {
+      "company": "Rocket Pharmaceuticals",
+      "city": "Cranbury",
+      "month": "July",
+      "effectiveDate": "2025-10-23T04:00:00.000Z",
+      "workforceAffected": 40,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 47
+    },
+    {
+      "company": "Rocket Pharmaceuticals",
+      "city": "Cranbury",
+      "month": "July",
+      "effectiveDate": "2025-12-31T05:00:00.000Z",
+      "workforceAffected": 40,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 116
+    },
+    {
+      "company": "Citibank",
+      "city": "Jersey City",
+      "month": "July",
+      "effectiveDate": "2025-10-21T04:00:00.000Z",
+      "workforceAffected": 11,
+      "industry": "Financial Services",
+      "layoffRound": 1,
+      "totalRounds": 5,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 45
+    },
+    {
+      "company": "Citibank",
+      "city": "Jersey City",
+      "month": "July",
+      "effectiveDate": "2025-10-28T04:00:00.000Z",
+      "workforceAffected": 11,
+      "industry": "Financial Services",
+      "layoffRound": 2,
+      "totalRounds": 5,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 52
+    },
+    {
+      "company": "Citibank",
+      "city": "Jersey City",
+      "month": "July",
+      "effectiveDate": "2025-10-29T04:00:00.000Z",
+      "workforceAffected": 11,
+      "industry": "Financial Services",
+      "layoffRound": 3,
+      "totalRounds": 5,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 53
+    },
+    {
+      "company": "Citibank",
+      "city": "Jersey City",
+      "month": "July",
+      "effectiveDate": "2025-11-03T05:00:00.000Z",
+      "workforceAffected": 11,
+      "industry": "Financial Services",
+      "layoffRound": 4,
+      "totalRounds": 5,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 58
+    },
+    {
+      "company": "Citibank",
+      "city": "Jersey City",
+      "month": "July",
+      "effectiveDate": "2025-11-09T05:00:00.000Z",
+      "workforceAffected": 8,
+      "industry": "Financial Services",
+      "layoffRound": 5,
+      "totalRounds": 5,
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 64
+    },
+    {
+      "company": "Spiral Binding",
+      "city": "Totowa",
+      "month": "July",
+      "effectiveDate": "2025-10-27T04:00:00.000Z",
+      "workforceAffected": 137,
+      "industry": "Manufacturing",
+      "postedDate": "2025-07-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 51
+    },
+    {
+      "company": "Claire's Boutiques Inc.",
+      "city": "Multiple NJ Counties",
+      "month": "August",
+      "effectiveDate": "2025-11-03T05:00:00.000Z",
+      "workforceAffected": 155,
+      "industry": "Retail",
+      "postedDate": "2025-08-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 58
+    },
+    {
+      "company": "Ernst & Young",
+      "city": "Hudson & Middlesex Counties",
+      "month": "August",
+      "effectiveDate": "2025-10-31T04:00:00.000Z",
+      "workforceAffected": 130,
+      "industry": "Professional Services",
+      "postedDate": "2025-08-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 55
+    },
+    {
+      "company": "Merck & Co.",
+      "city": "Rahway",
+      "month": "August",
+      "effectiveDate": "2025-11-14T05:00:00.000Z",
+      "workforceAffected": 58,
+      "industry": "Pharmaceuticals",
+      "postedDate": "2025-08-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 69
+    },
+    {
+      "company": "Mark Anthony Brewing",
+      "city": "Hillside",
+      "month": "August",
+      "effectiveDate": "2025-09-26T04:00:00.000Z",
+      "workforceAffected": 72,
+      "industry": "Manufacturing",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-08-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 20
+    },
+    {
+      "company": "Mark Anthony Brewing",
+      "city": "Hillside",
+      "month": "August",
+      "effectiveDate": "2025-11-03T05:00:00.000Z",
+      "workforceAffected": 71,
+      "industry": "Manufacturing",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-08-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 58
+    },
+    {
+      "company": "Valley National Bank",
+      "city": "Morristown",
+      "month": "August",
+      "effectiveDate": "2025-06-13T04:00:00.000Z",
+      "workforceAffected": 30,
+      "industry": "Financial Services",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-08-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -85
+    },
+    {
+      "company": "Valley National Bank",
+      "city": "Morristown",
+      "month": "August",
+      "effectiveDate": "2025-08-22T04:00:00.000Z",
+      "workforceAffected": 29,
+      "industry": "Financial Services",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-08-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -15
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "September",
+      "effectiveDate": "2025-11-28T05:00:00.000Z",
+      "workforceAffected": 10,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 1,
+      "totalRounds": 6,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 83
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "September",
+      "effectiveDate": "2025-12-31T05:00:00.000Z",
+      "workforceAffected": 10,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 2,
+      "totalRounds": 6,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 116
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "September",
+      "effectiveDate": "2026-01-19T05:00:00.000Z",
+      "workforceAffected": 10,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 3,
+      "totalRounds": 6,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 135
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "September",
+      "effectiveDate": "2026-01-30T05:00:00.000Z",
+      "workforceAffected": 10,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 4,
+      "totalRounds": 6,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 146
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "September",
+      "effectiveDate": "2026-03-06T05:00:00.000Z",
+      "workforceAffected": 10,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 5,
+      "totalRounds": 6,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 181
+    },
+    {
+      "company": "Novartis",
+      "city": "East Hanover",
+      "month": "September",
+      "effectiveDate": "2026-06-26T04:00:00.000Z",
+      "workforceAffected": 8,
+      "industry": "Pharmaceuticals",
+      "layoffRound": 6,
+      "totalRounds": 6,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 293
+    },
+    {
+      "company": "JP Morgan Chase",
+      "city": "Jersey City",
+      "month": "September",
+      "effectiveDate": "2025-11-24T05:00:00.000Z",
+      "workforceAffected": 58,
+      "industry": "Financial Services",
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 79
+    },
+    {
+      "company": "YNAP Corporation",
+      "city": "Mahwah",
+      "month": "September",
+      "effectiveDate": "2025-11-15T05:00:00.000Z",
+      "workforceAffected": 68,
+      "industry": "Retail",
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 70
+    },
+    {
+      "company": "Essendant",
+      "city": "Cranbury",
+      "month": "September",
+      "effectiveDate": "2025-12-01T05:00:00.000Z",
+      "workforceAffected": 171,
+      "industry": "Distribution",
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 86
+    },
+    {
+      "company": "BioReference Health",
+      "city": "Elmwood Park",
+      "month": "September",
+      "effectiveDate": "2025-07-14T04:00:00.000Z",
+      "workforceAffected": 35,
+      "industry": "Healthcare",
+      "layoffRound": 1,
+      "totalRounds": 2,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "recent",
+      "status": "completed",
+      "daysUntil": -54
+    },
+    {
+      "company": "BioReference Health",
+      "city": "Elmwood Park",
+      "month": "September",
+      "effectiveDate": "2025-09-15T04:00:00.000Z",
+      "workforceAffected": 34,
+      "industry": "Healthcare",
+      "layoffRound": 2,
+      "totalRounds": 2,
+      "postedDate": "2025-09-01T04:00:00.000Z",
+      "category": "upcoming",
+      "status": "scheduled",
+      "daysUntil": 9
+    }
+  ]
+}

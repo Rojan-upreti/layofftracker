@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">State Layoff Data - LayoffTracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="state-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <i class="fas fa-chart-line"></i>
+                    <span>LayoffTracker</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#states" class="nav-link">States</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- State Header -->
+        <section class="state-header">
+            <div class="container">
+                <div class="state-header-content">
+                    <div class="state-info">
+                        <div class="state-flag-large" id="stateFlag">🏛️</div>
+                        <div class="state-details">
+                            <h1 id="stateName">State Name</h1>
+                            <p class="state-code" id="stateCode">XX</p>
+                            <p class="state-population" id="statePopulation">Population: 0</p>
+                        </div>
+                    </div>
+                    <div class="state-stats-overview">
+                        <div class="stat-card-large">
+                            <i class="fas fa-users-slash"></i>
+                            <div class="stat-content">
+                                <h3 id="totalLayoffs">0</h3>
+                                <p>Total Layoffs (2024)</p>
+                            </div>
+                        </div>
+                        <div class="stat-card-large">
+                            <i class="fas fa-percentage"></i>
+                            <div class="stat-content">
+                                <h3 id="unemploymentRate">0%</h3>
+                                <p>Unemployment Rate</p>
+                            </div>
+                        </div>
+                        <div class="stat-card-large">
+                            <i class="fas fa-chart-line"></i>
+                            <div class="stat-content">
+                                <h3 id="layoffTrend">0%</h3>
+                                <p>Monthly Change</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layoff Announcements -->
+        <section class="layoffs-announcements-section">
+            <div class="container">
+                <h2 class="section-title">Layoff Announcements</h2>
+                
+                <!-- Upcoming Layoffs -->
+                <div class="layoffs-category">
+                    <h3 class="category-title upcoming">
+                        <i class="fas fa-clock"></i>
+                        Upcoming Layoffs
+                    </h3>
+                    <div class="layoffs-grid" id="upcomingLayoffs">
+                        <!-- Upcoming layoffs will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Recent Layoffs -->
+                <div class="layoffs-category">
+                    <h3 class="category-title recent">
+                        <i class="fas fa-history"></i>
+                        Year-to-Date Layoffs
+                    </h3>
+                    <div class="layoffs-grid" id="recentLayoffs">
+                        <!-- Recent layoffs will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Companies Section -->
+        <section class="companies-section">
+            <div class="container">
+                <h2 class="section-title">Companies with Layoffs</h2>
+                <div class="companies-grid" id="companiesGrid">
+                    <!-- Companies will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Industry Breakdown -->
+        <section class="industry-section">
+            <div class="container">
+                <h2 class="section-title">Layoffs by Industry</h2>
+                <div class="industry-grid" id="industryGrid">
+                    <!-- Industry data will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+            <div class="container">
+                <div class="charts-grid">
+                    <div class="chart-container full-width">
+                        <h3>Layoffs by Month</h3>
+                        <canvas id="layoffsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Economic Indicators -->
+        <section class="economic-indicators">
+            <div class="container">
+                <h2 class="section-title">Economic Indicators</h2>
+                <div class="indicators-grid">
+                    <div class="indicator-card">
+                        <i class="fas fa-building"></i>
+                        <h4>Job Openings</h4>
+                        <p class="indicator-value" id="jobOpenings">0</p>
+                        <p class="indicator-change positive">+5.2% from last month</p>
+                    </div>
+                    <div class="indicator-card">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Hiring Rate</h4>
+                        <p class="indicator-value" id="hiringRate">0%</p>
+                        <p class="indicator-change negative">-1.8% from last month</p>
+                    </div>
+                    <div class="indicator-card">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h4>Average Wage</h4>
+                        <p class="indicator-value" id="averageWage">$0</p>
+                        <p class="indicator-change positive">+2.1% from last month</p>
+                    </div>
+                    <div class="indicator-card">
+                        <i class="fas fa-industry"></i>
+                        <h4>GDP Growth</h4>
+                        <p class="indicator-value" id="gdpGrowth">0%</p>
+                        <p class="indicator-change neutral">Same as last quarter</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section class="comparison-section">
+            <div class="container">
+                <h2 class="section-title">Comparison with Other States</h2>
+                <div class="comparison-chart">
+                    <canvas id="comparisonChart"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-chart-line"></i>
+                        <span>LayoffTracker</span>
+                    </div>
+                    <p>Tracking employment trends across the United States to help you stay informed about the job market.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#states">States</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">API Documentation</a></li>
+                        <li><a href="#">Data Sources</a></li>
+                        <li><a href="#">Methodology</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@layofftracker.com</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LayoffTracker. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="data-loader.js"></script>
+    <script src="state-script.js"></script>
+</body>
+</html>
