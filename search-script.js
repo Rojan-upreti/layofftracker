@@ -18,15 +18,17 @@ let currentSearchResults = [];
 // Load all company data
 async function loadAllCompanies() {
     try {
-        const [njResponse, nyResponse, caResponse] = await Promise.all([
+        const [njResponse, nyResponse, caResponse, waResponse] = await Promise.all([
             fetch('NJ.json'),
             fetch('NY.json'),
-            fetch('CA.json')
+            fetch('CA.json'),
+            fetch('WA.json')
         ]);
-        
+
         const njData = await njResponse.json();
         const nyData = await nyResponse.json();
         const caData = await caResponse.json();
+        const waData = await waResponse.json();
         
         // Combine all companies from all states
         const njCompanies = [
@@ -42,6 +44,11 @@ async function loadAllCompanies() {
         const caCompanies = [
             ...(caData.upcomingLayoffs || []),
             ...(caData.recentLayoffs || [])
+        ];
+        
+        const waCompanies = [
+            ...(waData.upcomingLayoffs || []),
+            ...(waData.recentLayoffs || [])
         ];
         
         // Create unique company list with aggregated data
@@ -123,6 +130,32 @@ async function loadAllCompanies() {
             }
         });
         
+        // Process WA companies
+        waCompanies.forEach(layoff => {
+            const key = layoff.company.toLowerCase();
+            if (!companyMap.has(key)) {
+                companyMap.set(key, {
+                    name: layoff.company,
+                    layoffs: [],
+                    industry: layoff.industry,
+                    states: new Set(['Washington']),
+                    upcoming: [],
+                    recent: []
+                });
+            } else {
+                companyMap.get(key).states.add('Washington');
+            }
+            
+            const company = companyMap.get(key);
+            company.layoffs.push(layoff.layoffs);
+            
+            if (layoff.daysUntil > 0) {
+                company.upcoming.push(layoff);
+            } else {
+                company.recent.push(layoff);
+            }
+        });
+        
         // Convert to array and calculate totals
         allCompanies = Array.from(companyMap.values()).map(company => ({
             ...company,
@@ -130,7 +163,7 @@ async function loadAllCompanies() {
             states: Array.from(company.states)
         }));
         
-        console.log(`Loaded ${allCompanies.length} unique companies from NJ, NY, and CA`);
+        console.log(`Loaded ${allCompanies.length} unique companies from NJ, NY, CA, and WA`);
         
     } catch (error) {
         console.error('Error loading company data:', error);

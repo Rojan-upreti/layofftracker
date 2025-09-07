@@ -1,0 +1,1454 @@
+{
+  "totalLayoffs": 14514,
+  "upcomingLayoffs": [
+    {
+      "company": "Indeed, Inc.",
+      "layoffs": 92,
+      "date": "Sep 9, 2025",
+      "description": "92 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": 3,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Jack in the Box",
+      "layoffs": 12,
+      "date": "Sep 10, 2025",
+      "description": "12 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": 4,
+      "layoffRound": 2,
+      "totalRounds": 3
+    },
+    {
+      "company": "Jack in the Box",
+      "layoffs": 14,
+      "date": "Sep 10, 2025",
+      "description": "14 layoffs in Tukwila",
+      "industry": "Other",
+      "daysUntil": 4,
+      "layoffRound": 3,
+      "totalRounds": 3
+    },
+    {
+      "company": "FIS",
+      "layoffs": 138,
+      "date": "Sep 15, 2025",
+      "description": "138 layoffs in Bellevue",
+      "industry": "Other",
+      "daysUntil": 9,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Fred Meyer",
+      "layoffs": 226,
+      "date": "Sep 27, 2025",
+      "description": "226 layoffs in Tacoma",
+      "industry": "Retail",
+      "daysUntil": 21,
+      "layoffRound": 5,
+      "totalRounds": 5
+    },
+    {
+      "company": "RV Country Washington LLC",
+      "layoffs": 17,
+      "date": "Sep 30, 2025",
+      "description": "17 layoffs in Kelso",
+      "industry": "Other",
+      "daysUntil": 24,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Microsoft",
+      "layoffs": 40,
+      "date": "Oct 3, 2025",
+      "description": "40 layoffs in Redmond",
+      "industry": "Technology",
+      "daysUntil": 27,
+      "layoffRound": 1,
+      "totalRounds": 4
+    },
+    {
+      "company": "Jack in the Box",
+      "layoffs": 13,
+      "date": "Oct 3, 2025",
+      "description": "13 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": 27,
+      "layoffRound": 1,
+      "totalRounds": 3
+    },
+    {
+      "company": "Providence Health & Services",
+      "layoffs": 126,
+      "date": "Oct 7, 2025",
+      "description": "126 layoffs in Various Locations",
+      "industry": "Healthcare",
+      "daysUntil": 31,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Oracle America, Inc.",
+      "layoffs": 161,
+      "date": "Oct 13, 2025",
+      "description": "161 layoffs in Seattle",
+      "industry": "Technology",
+      "daysUntil": 37,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Block, Inc.",
+      "layoffs": 4,
+      "date": "Oct 13, 2025",
+      "description": "4 layoffs in Statewide",
+      "industry": "Other",
+      "daysUntil": 37,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "T-Mobile",
+      "layoffs": 121,
+      "date": "Oct 13, 2025",
+      "description": "121 layoffs in King County",
+      "industry": "Technology",
+      "daysUntil": 37,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "F5, Inc.",
+      "layoffs": 106,
+      "date": "Oct 15, 2025",
+      "description": "106 layoffs in Seattle and Liberty Lake",
+      "industry": "Technology",
+      "daysUntil": 39,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Fred Meyer",
+      "layoffs": 172,
+      "date": "Oct 17, 2025",
+      "description": "172 layoffs in Kent",
+      "industry": "Retail",
+      "daysUntil": 41,
+      "layoffRound": 3,
+      "totalRounds": 5
+    },
+    {
+      "company": "Fred Meyer",
+      "layoffs": 189,
+      "date": "Oct 17, 2025",
+      "description": "189 layoffs in Everett",
+      "industry": "Retail",
+      "daysUntil": 41,
+      "layoffRound": 4,
+      "totalRounds": 5
+    },
+    {
+      "company": "Fred Meyer",
+      "layoffs": 194,
+      "date": "Oct 18, 2025",
+      "description": "194 layoffs in Redmond",
+      "industry": "Retail",
+      "daysUntil": 42,
+      "layoffRound": 1,
+      "totalRounds": 5
+    },
+    {
+      "company": "Fred Meyer",
+      "layoffs": 201,
+      "date": "Oct 18, 2025",
+      "description": "201 layoffs in Seattle",
+      "industry": "Retail",
+      "daysUntil": 42,
+      "layoffRound": 2,
+      "totalRounds": 5
+    },
+    {
+      "company": "Car Toys, Inc.",
+      "layoffs": 177,
+      "date": "Oct 20, 2025",
+      "description": "177 layoffs in Various Locations",
+      "industry": "Retail",
+      "daysUntil": 44,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Providence Health & Services",
+      "layoffs": 5,
+      "date": "Oct 25, 2025",
+      "description": "5 layoffs in Seattle",
+      "industry": "Healthcare",
+      "daysUntil": 49,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Rec Room, Inc.",
+      "layoffs": 141,
+      "date": "Oct 26, 2025",
+      "description": "141 layoffs in Seattle",
+      "industry": "Technology",
+      "daysUntil": 50,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Zeco Systems, Inc.",
+      "layoffs": 6,
+      "date": "Oct 31, 2025",
+      "description": "6 layoffs in Various Locations",
+      "industry": "Technology",
+      "daysUntil": 55,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Oracle America, Inc.",
+      "layoffs": 101,
+      "date": "Nov 3, 2025",
+      "description": "101 layoffs in Seattle",
+      "industry": "Technology",
+      "daysUntil": 58,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Salesforce, Inc.",
+      "layoffs": 93,
+      "date": "Nov 3, 2025",
+      "description": "93 layoffs in Seattle",
+      "industry": "Technology",
+      "daysUntil": 58,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Nordstrom Credit Bank",
+      "layoffs": 1,
+      "date": "Nov 15, 2025",
+      "description": "1 layoffs in Washington",
+      "industry": "Retail",
+      "daysUntil": 70,
+      "layoffRound": 1,
+      "totalRounds": 1
+    }
+  ],
+  "recentLayoffs": [
+    {
+      "company": "Quality Food Centers, Inc",
+      "layoffs": 76,
+      "date": "Sep 3, 2025",
+      "description": "76 layoffs in Mill Creek",
+      "industry": "Food Service",
+      "daysUntil": -3,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Microsoft",
+      "layoffs": 830,
+      "date": "Aug 31, 2025",
+      "description": "830 layoffs in Redmond and Bellevue",
+      "industry": "Technology",
+      "daysUntil": -6,
+      "layoffRound": 2,
+      "totalRounds": 4
+    },
+    {
+      "company": "Northwest Offset Printing, Inc.",
+      "layoffs": 68,
+      "date": "Aug 31, 2025",
+      "description": "68 layoffs in Spokane Valley",
+      "industry": "Other",
+      "daysUntil": -6,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Pfizer",
+      "layoffs": 100,
+      "date": "Aug 25, 2025",
+      "description": "100 layoffs in Bothell",
+      "industry": "Healthcare",
+      "daysUntil": -12,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Amazon Fresh",
+      "layoffs": 125,
+      "date": "Aug 19, 2025",
+      "description": "125 layoffs in Federal Way",
+      "industry": "Technology",
+      "daysUntil": -18,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "LevelTen Energy, Inc.",
+      "layoffs": 60,
+      "date": "Aug 15, 2025",
+      "description": "60 layoffs in Seattle",
+      "industry": "Energy & Utilities",
+      "daysUntil": -22,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "KIRA Services, LLC",
+      "layoffs": 7,
+      "date": "Aug 11, 2025",
+      "description": "7 layoffs in Pacific Beach",
+      "industry": "Professional Services",
+      "daysUntil": -26,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Del Monte Foods, Inc.",
+      "layoffs": 51,
+      "date": "Aug 8, 2025",
+      "description": "51 layoffs in Yakima",
+      "industry": "Food Service",
+      "daysUntil": -29,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Incyte Diagnostics",
+      "layoffs": 310,
+      "date": "Aug 4, 2025",
+      "description": "310 layoffs in Spokane Valley",
+      "industry": "Other",
+      "daysUntil": -33,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Microsoft",
+      "layoffs": 305,
+      "date": "Aug 1, 2025",
+      "description": "305 layoffs in Redmond",
+      "industry": "Technology",
+      "daysUntil": -36,
+      "layoffRound": 3,
+      "totalRounds": 4
+    },
+    {
+      "company": "Hood Packaging Corporation",
+      "layoffs": 94,
+      "date": "Aug 1, 2025",
+      "description": "94 layoffs in Vancouver",
+      "industry": "Other",
+      "daysUntil": -36,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Virginia Mason Franciscan Health Virtual Health Services",
+      "layoffs": 116,
+      "date": "Jul 28, 2025",
+      "description": "116 layoffs in Tacoma",
+      "industry": "Healthcare",
+      "daysUntil": -40,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "ByteDance, Inc.",
+      "layoffs": 27,
+      "date": "Jul 28, 2025",
+      "description": "27 layoffs in Bellevue",
+      "industry": "Other",
+      "daysUntil": -40,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "TikTok, Inc.",
+      "layoffs": 38,
+      "date": "Jul 28, 2025",
+      "description": "38 layoffs in Bellevue",
+      "industry": "Other",
+      "daysUntil": -40,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Microsoft",
+      "layoffs": 1985,
+      "date": "Jul 12, 2025",
+      "description": "1,985 layoffs in Redmond",
+      "industry": "Technology",
+      "daysUntil": -56,
+      "layoffRound": 4,
+      "totalRounds": 4
+    },
+    {
+      "company": "MacMillan-Piper, LLC.",
+      "layoffs": 92,
+      "date": "Jul 10, 2025",
+      "description": "92 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": -58,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "GSC Transport, Inc.",
+      "layoffs": 10,
+      "date": "Jul 10, 2025",
+      "description": "10 layoffs in Tacoma",
+      "industry": "Other",
+      "daysUntil": -58,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "GSC Solutions, Inc.",
+      "layoffs": 7,
+      "date": "Jul 10, 2025",
+      "description": "7 layoffs in Tacoma",
+      "industry": "Other",
+      "daysUntil": -58,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "College Success Foundation",
+      "layoffs": 100,
+      "date": "Jul 9, 2025",
+      "description": "100 layoffs in Bellevue",
+      "industry": "Education",
+      "daysUntil": -59,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Western Forest Products Inc.",
+      "layoffs": 112,
+      "date": "Jul 8, 2025",
+      "description": "112 layoffs in Vancouver",
+      "industry": "Other",
+      "daysUntil": -60,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Starbucks",
+      "layoffs": 8,
+      "date": "Jul 4, 2025",
+      "description": "8 layoffs in Seattle",
+      "industry": "Retail",
+      "daysUntil": -64,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Quality Built, LLC",
+      "layoffs": 1,
+      "date": "Jul 3, 2025",
+      "description": "1 layoffs in Not Provided",
+      "industry": "Other",
+      "daysUntil": -65,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "MV Transportation, Inc",
+      "layoffs": 287,
+      "date": "Jun 30, 2025",
+      "description": "287 layoffs in Redmond",
+      "industry": "Transportation",
+      "daysUntil": -68,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Enterprise for Progress in the Community (EPIC)",
+      "layoffs": 198,
+      "date": "Jun 30, 2025",
+      "description": "198 layoffs in Yakima",
+      "industry": "Non-Profit & Social Services",
+      "daysUntil": -68,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "LifeSkills Connection Inc.",
+      "layoffs": 119,
+      "date": "Jun 30, 2025",
+      "description": "119 layoffs in Sedro Woolley",
+      "industry": "Other",
+      "daysUntil": -68,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Accelerate360 Distribution, LLC - Dakota Merchandising Work Unit",
+      "layoffs": 31,
+      "date": "Jun 28, 2025",
+      "description": "31 layoffs in Various Locations",
+      "industry": "Other",
+      "daysUntil": -70,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "AMT Medical, Inc. dba Velocity medtech",
+      "layoffs": 70,
+      "date": "Jun 23, 2025",
+      "description": "70 layoffs in Monroe",
+      "industry": "Healthcare",
+      "daysUntil": -75,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "TEKsystems, Inc.",
+      "layoffs": 67,
+      "date": "Jun 13, 2025",
+      "description": "67 layoffs in Redmond",
+      "industry": "Other",
+      "daysUntil": -85,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "The Bartell Drug Company (Rite Aid)",
+      "layoffs": 131,
+      "date": "Jun 4, 2025",
+      "description": "131 layoffs in Des Moines",
+      "industry": "Other",
+      "daysUntil": -94,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "United States Cellular Corporation",
+      "layoffs": 86,
+      "date": "Jun 2, 2025",
+      "description": "86 layoffs in Various Locations",
+      "industry": "Other",
+      "daysUntil": -96,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "SDS Lumber LLC",
+      "layoffs": 81,
+      "date": "Jun 2, 2025",
+      "description": "81 layoffs in Bingen",
+      "industry": "Other",
+      "daysUntil": -96,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "American Medical Response Ambulance Service, Inc.",
+      "layoffs": 35,
+      "date": "May 31, 2025",
+      "description": "35 layoffs in Centralia",
+      "industry": "Healthcare",
+      "daysUntil": -98,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Cornish College of the Arts",
+      "layoffs": 354,
+      "date": "May 31, 2025",
+      "description": "354 layoffs in Seattle",
+      "industry": "Education",
+      "daysUntil": -98,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Emerald Transport Inc.",
+      "layoffs": 1,
+      "date": "May 27, 2025",
+      "description": "1 layoffs in Quincy",
+      "industry": "Other",
+      "daysUntil": -102,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Cow Palace LLC",
+      "layoffs": 100,
+      "date": "May 9, 2025",
+      "description": "100 layoffs in Granger",
+      "industry": "Other",
+      "daysUntil": -120,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "The Cheesecake Factory",
+      "layoffs": 119,
+      "date": "May 4, 2025",
+      "description": "119 layoffs in Seattle",
+      "industry": "Manufacturing",
+      "daysUntil": -125,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Starbucks",
+      "layoffs": 612,
+      "date": "May 2, 2025",
+      "description": "612 layoffs in Seattle",
+      "industry": "Retail",
+      "daysUntil": -127,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Warner Bros. Discovery, Inc.",
+      "layoffs": 131,
+      "date": "Apr 26, 2025",
+      "description": "131 layoffs in Kirkland",
+      "industry": "Other",
+      "daysUntil": -133,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "SambaNova Systems",
+      "layoffs": 8,
+      "date": "Apr 22, 2025",
+      "description": "8 layoffs in Various Locations",
+      "industry": "Other",
+      "daysUntil": -137,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "MSRE Management, L.L.C., dba Martin Selig Real Estate",
+      "layoffs": 86,
+      "date": "Apr 1, 2025",
+      "description": "86 layoffs in Seattle",
+      "industry": "Real Estate",
+      "daysUntil": -158,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Recreational Equipment Inc.",
+      "layoffs": 31,
+      "date": "Mar 31, 2025",
+      "description": "31 layoffs in Various Locations",
+      "industry": "Other",
+      "daysUntil": -159,
+      "layoffRound": 1,
+      "totalRounds": 3
+    },
+    {
+      "company": "Recreational Equipment Inc.",
+      "layoffs": 4,
+      "date": "Mar 31, 2025",
+      "description": "4 layoffs in Issaquah",
+      "industry": "Other",
+      "daysUntil": -159,
+      "layoffRound": 2,
+      "totalRounds": 3
+    },
+    {
+      "company": "Advanced Drainage Systems, Inc.",
+      "layoffs": 54,
+      "date": "Mar 29, 2025",
+      "description": "54 layoffs in Olympia",
+      "industry": "Other",
+      "daysUntil": -161,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "General Parts Distribution, LLC",
+      "layoffs": 100,
+      "date": "Feb 26, 2025",
+      "description": "100 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": -192,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Boeing",
+      "layoffs": 396,
+      "date": "Feb 21, 2025",
+      "description": "396 layoffs in Various Locations",
+      "industry": "Manufacturing",
+      "daysUntil": -197,
+      "layoffRound": 1,
+      "totalRounds": 3
+    },
+    {
+      "company": "Recreational Equipment Inc.",
+      "layoffs": 45,
+      "date": "Jan 24, 2025",
+      "description": "45 layoffs in Sumner",
+      "industry": "Other",
+      "daysUntil": -225,
+      "layoffRound": 3,
+      "totalRounds": 3
+    },
+    {
+      "company": "Boeing",
+      "layoffs": 2192,
+      "date": "Jan 17, 2025",
+      "description": "2,192 layoffs in Various Locations",
+      "industry": "Manufacturing",
+      "daysUntil": -232,
+      "layoffRound": 2,
+      "totalRounds": 3
+    },
+    {
+      "company": "Gilead Sciences, Inc.",
+      "layoffs": 72,
+      "date": "Jan 17, 2025",
+      "description": "72 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": -232,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "REC Silicon, Inc.",
+      "layoffs": 224,
+      "date": "Jan 16, 2025",
+      "description": "224 layoffs in Moses Lake",
+      "industry": "Other",
+      "daysUntil": -233,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Associated Materials, LLC",
+      "layoffs": 150,
+      "date": "Jan 13, 2025",
+      "description": "150 layoffs in Fife",
+      "industry": "Other",
+      "daysUntil": -236,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Providence Medical Group",
+      "layoffs": 9,
+      "date": "Dec 31, 2024",
+      "description": "9 layoffs in Vancouver",
+      "industry": "Healthcare",
+      "daysUntil": -249,
+      "layoffRound": 1,
+      "totalRounds": 2
+    },
+    {
+      "company": "Providence Medical Group",
+      "layoffs": 106,
+      "date": "Dec 31, 2024",
+      "description": "106 layoffs in Battleground",
+      "industry": "Healthcare",
+      "daysUntil": -249,
+      "layoffRound": 2,
+      "totalRounds": 2
+    },
+    {
+      "company": "Boeing",
+      "layoffs": 7,
+      "date": "Dec 20, 2024",
+      "description": "7 layoffs in Various Locations",
+      "industry": "Manufacturing",
+      "daysUntil": -260,
+      "layoffRound": 3,
+      "totalRounds": 3
+    },
+    {
+      "company": "Lamb Weston, Inc",
+      "layoffs": 379,
+      "date": "Nov 30, 2024",
+      "description": "379 layoffs in Connell",
+      "industry": "Other",
+      "daysUntil": -280,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "AGC Biologics, Inc.",
+      "layoffs": 10,
+      "date": "Nov 22, 2024",
+      "description": "10 layoffs in Bothell",
+      "industry": "Other",
+      "daysUntil": -288,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Ardagh Glass Inc.",
+      "layoffs": 245,
+      "date": "Nov 7, 2024",
+      "description": "245 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": -303,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Columbia River Mental Health Services",
+      "layoffs": 112,
+      "date": "Nov 4, 2024",
+      "description": "112 layoffs in Vancouver",
+      "industry": "Healthcare",
+      "daysUntil": -306,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Sony Interactive Entertainment LLC, Firewalk Studios",
+      "layoffs": 174,
+      "date": "Nov 1, 2024",
+      "description": "174 layoffs in Bellevue",
+      "industry": "Media & Entertainment",
+      "daysUntil": -309,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "SunPower Corporation",
+      "layoffs": 98,
+      "date": "Sep 24, 2024",
+      "description": "98 layoffs in Bellevue",
+      "industry": "Energy & Utilities",
+      "daysUntil": -347,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Homegrown Partners LLC",
+      "layoffs": 158,
+      "date": "Sep 15, 2024",
+      "description": "158 layoffs in King County",
+      "industry": "Other",
+      "daysUntil": -356,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Lost Boys Interactive, LLC",
+      "layoffs": 3,
+      "date": "Sep 9, 2024",
+      "description": "3 layoffs in Various Locations",
+      "industry": "Other",
+      "daysUntil": -362,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Providence Sacred Heart Medical Center",
+      "layoffs": 50,
+      "date": "Sep 7, 2024",
+      "description": "50 layoffs in Spokane",
+      "industry": "Healthcare",
+      "daysUntil": -364,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "McKinley Paper Company",
+      "layoffs": 190,
+      "date": "Aug 25, 2024",
+      "description": "190 layoffs in Port Angeles",
+      "industry": "Other",
+      "daysUntil": -377,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "New Columbia Fruit Packers, LLC",
+      "layoffs": 216,
+      "date": "Aug 16, 2024",
+      "description": "216 layoffs in Yakima",
+      "industry": "Other",
+      "daysUntil": -386,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Synchronous LLC dba First Mode",
+      "layoffs": 65,
+      "date": "Aug 5, 2024",
+      "description": "65 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": -397,
+      "layoffRound": 1,
+      "totalRounds": 1
+    },
+    {
+      "company": "Expedia, Inc.",
+      "layoffs": 36,
+      "date": "Aug 1, 2024",
+      "description": "36 layoffs in Seattle",
+      "industry": "Other",
+      "daysUntil": -401,
+      "layoffRound": 1,
+      "totalRounds": 1
+    }
+  ],
+  "currentLayoffs": [],
+  "industryBreakdown": {
+    "Retail": 1780,
+    "Technology": 4014,
+    "Healthcare": 729,
+    "Other": 3786,
+    "Food Service": 127,
+    "Energy & Utilities": 158,
+    "Professional Services": 7,
+    "Education": 454,
+    "Transportation": 287,
+    "Non-Profit & Social Services": 198,
+    "Manufacturing": 2714,
+    "Real Estate": 86,
+    "Media & Entertainment": 174
+  },
+  "monthlyTrends": {
+    "Nov 2025": 195,
+    "Oct 2025": 1656,
+    "Sep 2025": 575,
+    "Aug 2025": 1950,
+    "Jul 2025": 2496,
+    "May 2025": 1221,
+    "Jun 2025": 1070,
+    "Apr 2025": 225,
+    "Mar 2025": 89,
+    "Jan 2025": 2683,
+    "Feb 2025": 496,
+    "Dec 2024": 122,
+    "Nov 2024": 920,
+    "Sep 2024": 309,
+    "Aug 2024": 507
+  },
+  "topCompanies": [
+    {
+      "name": "Microsoft",
+      "layoffs": 3160,
+      "industry": "Technology",
+      "city": "Redmond",
+      "rounds": 4
+    },
+    {
+      "name": "Boeing",
+      "layoffs": 2595,
+      "industry": "Manufacturing",
+      "city": "Various Locations",
+      "rounds": 3
+    },
+    {
+      "name": "Fred Meyer",
+      "layoffs": 982,
+      "industry": "Retail",
+      "city": "Redmond",
+      "rounds": 5
+    },
+    {
+      "name": "Starbucks",
+      "layoffs": 620,
+      "industry": "Retail",
+      "city": "Seattle",
+      "rounds": 2
+    },
+    {
+      "name": "Lamb Weston, Inc",
+      "layoffs": 379,
+      "industry": "Other",
+      "city": "Connell",
+      "rounds": 1
+    },
+    {
+      "name": "Cornish College of the Arts",
+      "layoffs": 354,
+      "industry": "Education",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "Incyte Diagnostics",
+      "layoffs": 310,
+      "industry": "Other",
+      "city": "Spokane Valley",
+      "rounds": 1
+    },
+    {
+      "name": "MV Transportation, Inc",
+      "layoffs": 287,
+      "industry": "Transportation",
+      "city": "Redmond",
+      "rounds": 1
+    },
+    {
+      "name": "Oracle America, Inc.",
+      "layoffs": 262,
+      "industry": "Technology",
+      "city": "Seattle",
+      "rounds": 2
+    },
+    {
+      "name": "Ardagh Glass Inc.",
+      "layoffs": 245,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "REC Silicon, Inc.",
+      "layoffs": 224,
+      "industry": "Other",
+      "city": "Moses Lake",
+      "rounds": 1
+    },
+    {
+      "name": "New Columbia Fruit Packers, LLC",
+      "layoffs": 216,
+      "industry": "Other",
+      "city": "Yakima",
+      "rounds": 1
+    },
+    {
+      "name": "Enterprise for Progress in the Community (EPIC)",
+      "layoffs": 198,
+      "industry": "Non-Profit & Social Services",
+      "city": "Yakima",
+      "rounds": 1
+    },
+    {
+      "name": "McKinley Paper Company",
+      "layoffs": 190,
+      "industry": "Other",
+      "city": "Port Angeles",
+      "rounds": 1
+    },
+    {
+      "name": "Car Toys, Inc.",
+      "layoffs": 177,
+      "industry": "Retail",
+      "city": "Various Locations",
+      "rounds": 1
+    },
+    {
+      "name": "Sony Interactive Entertainment LLC, Firewalk Studios",
+      "layoffs": 174,
+      "industry": "Media & Entertainment",
+      "city": "Bellevue",
+      "rounds": 1
+    },
+    {
+      "name": "Homegrown Partners LLC",
+      "layoffs": 158,
+      "industry": "Other",
+      "city": "King County",
+      "rounds": 1
+    },
+    {
+      "name": "Associated Materials, LLC",
+      "layoffs": 150,
+      "industry": "Other",
+      "city": "Fife",
+      "rounds": 1
+    },
+    {
+      "name": "Rec Room, Inc.",
+      "layoffs": 141,
+      "industry": "Technology",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "FIS",
+      "layoffs": 138,
+      "industry": "Other",
+      "city": "Bellevue",
+      "rounds": 1
+    },
+    {
+      "name": "Providence Health & Services",
+      "layoffs": 131,
+      "industry": "Healthcare",
+      "city": "Seattle",
+      "rounds": 2
+    },
+    {
+      "name": "The Bartell Drug Company (Rite Aid)",
+      "layoffs": 131,
+      "industry": "Other",
+      "city": "Des Moines",
+      "rounds": 1
+    },
+    {
+      "name": "Warner Bros. Discovery, Inc.",
+      "layoffs": 131,
+      "industry": "Other",
+      "city": "Kirkland",
+      "rounds": 1
+    },
+    {
+      "name": "Amazon Fresh",
+      "layoffs": 125,
+      "industry": "Technology",
+      "city": "Federal Way",
+      "rounds": 1
+    },
+    {
+      "name": "T-Mobile",
+      "layoffs": 121,
+      "industry": "Technology",
+      "city": "King County",
+      "rounds": 1
+    },
+    {
+      "name": "LifeSkills Connection Inc.",
+      "layoffs": 119,
+      "industry": "Other",
+      "city": "Sedro Woolley",
+      "rounds": 1
+    },
+    {
+      "name": "The Cheesecake Factory",
+      "layoffs": 119,
+      "industry": "Manufacturing",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "Virginia Mason Franciscan Health Virtual Health Services",
+      "layoffs": 116,
+      "industry": "Healthcare",
+      "city": "Tacoma",
+      "rounds": 1
+    },
+    {
+      "name": "Providence Medical Group",
+      "layoffs": 115,
+      "industry": "Healthcare",
+      "city": "Vancouver",
+      "rounds": 2
+    },
+    {
+      "name": "Western Forest Products Inc.",
+      "layoffs": 112,
+      "industry": "Other",
+      "city": "Vancouver",
+      "rounds": 1
+    },
+    {
+      "name": "Columbia River Mental Health Services",
+      "layoffs": 112,
+      "industry": "Healthcare",
+      "city": "Vancouver",
+      "rounds": 1
+    },
+    {
+      "name": "F5, Inc.",
+      "layoffs": 106,
+      "industry": "Technology",
+      "city": "Seattle and Liberty Lake",
+      "rounds": 1
+    },
+    {
+      "name": "Pfizer",
+      "layoffs": 100,
+      "industry": "Healthcare",
+      "city": "Bothell",
+      "rounds": 1
+    },
+    {
+      "name": "College Success Foundation",
+      "layoffs": 100,
+      "industry": "Education",
+      "city": "Bellevue",
+      "rounds": 1
+    },
+    {
+      "name": "Cow Palace LLC",
+      "layoffs": 100,
+      "industry": "Other",
+      "city": "Granger",
+      "rounds": 1
+    },
+    {
+      "name": "General Parts Distribution, LLC",
+      "layoffs": 100,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "SunPower Corporation",
+      "layoffs": 98,
+      "industry": "Energy & Utilities",
+      "city": "Bellevue",
+      "rounds": 1
+    },
+    {
+      "name": "Hood Packaging Corporation",
+      "layoffs": 94,
+      "industry": "Other",
+      "city": "Vancouver",
+      "rounds": 1
+    },
+    {
+      "name": "Salesforce, Inc.",
+      "layoffs": 93,
+      "industry": "Technology",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "Indeed, Inc.",
+      "layoffs": 92,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "MacMillan-Piper, LLC.",
+      "layoffs": 92,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "United States Cellular Corporation",
+      "layoffs": 86,
+      "industry": "Other",
+      "city": "Various Locations",
+      "rounds": 1
+    },
+    {
+      "name": "MSRE Management, L.L.C., dba Martin Selig Real Estate",
+      "layoffs": 86,
+      "industry": "Real Estate",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "SDS Lumber LLC",
+      "layoffs": 81,
+      "industry": "Other",
+      "city": "Bingen",
+      "rounds": 1
+    },
+    {
+      "name": "Recreational Equipment Inc.",
+      "layoffs": 80,
+      "industry": "Other",
+      "city": "Various Locations",
+      "rounds": 3
+    },
+    {
+      "name": "Quality Food Centers, Inc",
+      "layoffs": 76,
+      "industry": "Food Service",
+      "city": "Mill Creek",
+      "rounds": 1
+    },
+    {
+      "name": "Gilead Sciences, Inc.",
+      "layoffs": 72,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "AMT Medical, Inc. dba Velocity medtech",
+      "layoffs": 70,
+      "industry": "Healthcare",
+      "city": "Monroe",
+      "rounds": 1
+    },
+    {
+      "name": "Northwest Offset Printing, Inc.",
+      "layoffs": 68,
+      "industry": "Other",
+      "city": "Spokane Valley",
+      "rounds": 1
+    },
+    {
+      "name": "TEKsystems, Inc.",
+      "layoffs": 67,
+      "industry": "Other",
+      "city": "Redmond",
+      "rounds": 1
+    },
+    {
+      "name": "Synchronous LLC dba First Mode",
+      "layoffs": 65,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "LevelTen Energy, Inc.",
+      "layoffs": 60,
+      "industry": "Energy & Utilities",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "Advanced Drainage Systems, Inc.",
+      "layoffs": 54,
+      "industry": "Other",
+      "city": "Olympia",
+      "rounds": 1
+    },
+    {
+      "name": "Del Monte Foods, Inc.",
+      "layoffs": 51,
+      "industry": "Food Service",
+      "city": "Yakima",
+      "rounds": 1
+    },
+    {
+      "name": "Providence Sacred Heart Medical Center",
+      "layoffs": 50,
+      "industry": "Healthcare",
+      "city": "Spokane",
+      "rounds": 1
+    },
+    {
+      "name": "Jack in the Box",
+      "layoffs": 39,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 3
+    },
+    {
+      "name": "TikTok, Inc.",
+      "layoffs": 38,
+      "industry": "Other",
+      "city": "Bellevue",
+      "rounds": 1
+    },
+    {
+      "name": "Expedia, Inc.",
+      "layoffs": 36,
+      "industry": "Other",
+      "city": "Seattle",
+      "rounds": 1
+    },
+    {
+      "name": "American Medical Response Ambulance Service, Inc.",
+      "layoffs": 35,
+      "industry": "Healthcare",
+      "city": "Centralia",
+      "rounds": 1
+    },
+    {
+      "name": "Accelerate360 Distribution, LLC - Dakota Merchandising Work Unit",
+      "layoffs": 31,
+      "industry": "Other",
+      "city": "Various Locations",
+      "rounds": 1
+    },
+    {
+      "name": "ByteDance, Inc.",
+      "layoffs": 27,
+      "industry": "Other",
+      "city": "Bellevue",
+      "rounds": 1
+    },
+    {
+      "name": "RV Country Washington LLC",
+      "layoffs": 17,
+      "industry": "Other",
+      "city": "Kelso",
+      "rounds": 1
+    },
+    {
+      "name": "GSC Transport, Inc.",
+      "layoffs": 10,
+      "industry": "Other",
+      "city": "Tacoma",
+      "rounds": 1
+    },
+    {
+      "name": "AGC Biologics, Inc.",
+      "layoffs": 10,
+      "industry": "Other",
+      "city": "Bothell",
+      "rounds": 1
+    },
+    {
+      "name": "SambaNova Systems",
+      "layoffs": 8,
+      "industry": "Other",
+      "city": "Various Locations",
+      "rounds": 1
+    },
+    {
+      "name": "KIRA Services, LLC",
+      "layoffs": 7,
+      "industry": "Professional Services",
+      "city": "Pacific Beach",
+      "rounds": 1
+    },
+    {
+      "name": "GSC Solutions, Inc.",
+      "layoffs": 7,
+      "industry": "Other",
+      "city": "Tacoma",
+      "rounds": 1
+    },
+    {
+      "name": "Zeco Systems, Inc.",
+      "layoffs": 6,
+      "industry": "Technology",
+      "city": "Various Locations",
+      "rounds": 1
+    },
+    {
+      "name": "Block, Inc.",
+      "layoffs": 4,
+      "industry": "Other",
+      "city": "Statewide",
+      "rounds": 1
+    },
+    {
+      "name": "Lost Boys Interactive, LLC",
+      "layoffs": 3,
+      "industry": "Other",
+      "city": "Various Locations",
+      "rounds": 1
+    },
+    {
+      "name": "Nordstrom Credit Bank",
+      "layoffs": 1,
+      "industry": "Retail",
+      "city": "Washington",
+      "rounds": 1
+    },
+    {
+      "name": "Quality Built, LLC",
+      "layoffs": 1,
+      "industry": "Other",
+      "city": "Not Provided",
+      "rounds": 1
+    },
+    {
+      "name": "Emerald Transport Inc.",
+      "layoffs": 1,
+      "industry": "Other",
+      "city": "Quincy",
+      "rounds": 1
+    }
+  ],
+  "lastUpdated": "2025-09-07T05:06:28.195Z"
+}

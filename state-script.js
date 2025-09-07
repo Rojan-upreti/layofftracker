@@ -33,6 +33,7 @@ const stateData = {
     'NM': { name: 'New Mexico', flag: '🌶️', layoffs: 520, unemployment: 4.1, population: 2117522, trend: 0.6 },
         'NY': { name: 'New York', flag: '🗽', layoffs: 11678, unemployment: 4.0, population: 20201249, trend: 2.5 },
         'CA': { name: 'California', flag: '🌴', layoffs: 108383, unemployment: 4.1, population: 39538223, trend: 3.2 },
+        'WA': { name: 'Washington', flag: '🌲', layoffs: 14514, unemployment: 4.2, population: 7705281, trend: 2.8 },
     'NC': { name: 'North Carolina', flag: '🌲', layoffs: 1900, unemployment: 3.3, population: 10439388, trend: 1.6 },
     'ND': { name: 'North Dakota', flag: '🌾', layoffs: 180, unemployment: 2.4, population: 1961504, trend: -0.8 },
     'OH': { name: 'Ohio', flag: '🌰', layoffs: 2100, unemployment: 3.6, population: 11799448, trend: 1.8 },

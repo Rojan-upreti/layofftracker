@@ -4,7 +4,8 @@ const statesData = [
     { name: 'Alaska', code: 'AK', flag: '🏔️', layoffs: 320, unemployment: 4.2, population: 733391 },
     { name: 'Arizona', code: 'AZ', flag: '🌵', layoffs: 2100, unemployment: 3.8, population: 7151502 },
     { name: 'Arkansas', code: 'AR', flag: '💎', layoffs: 890, unemployment: 3.4, population: 3011524 },
-    { name: 'California', code: 'CA', flag: '🌴', layoffs: 108383, unemployment: 4.1, population: 39538223 },
+        { name: 'California', code: 'CA', flag: '🌴', layoffs: 108383, unemployment: 4.1, population: 39538223 },
+        { name: 'Washington', code: 'WA', flag: '🌲', layoffs: 14514, unemployment: 4.2, population: 7705281 },
     { name: 'Colorado', code: 'CO', flag: '🏔️', layoffs: 1650, unemployment: 3.2, population: 5773714 },
     { name: 'Connecticut', code: 'CT', flag: '🏛️', layoffs: 980, unemployment: 3.6, population: 3605944 },
     { name: 'Delaware', code: 'DE', flag: '🦆', layoffs: 420, unemployment: 3.3, population: 989948 },
@@ -46,7 +47,6 @@ const statesData = [
     { name: 'Utah', code: 'UT', flag: '🏔️', layoffs: 650, unemployment: 2.9, population: 3271616 },
     { name: 'Vermont', code: 'VT', flag: '🍁', layoffs: 180, unemployment: 2.8, population: 643077 },
     { name: 'Virginia', code: 'VA', flag: '🏛️', layoffs: 1400, unemployment: 3.0, population: 8631393 },
-    { name: 'Washington', code: 'WA', flag: '🌲', layoffs: 1800, unemployment: 3.9, population: 7705281 },
     { name: 'West Virginia', code: 'WV', flag: '⛰️', layoffs: 420, unemployment: 4.2, population: 1793716 },
     { name: 'Wisconsin', code: 'WI', flag: '🧀', layoffs: 850, unemployment: 3.0, population: 5893718 },
     { name: 'Wyoming', code: 'WY', flag: '🐎', layoffs: 150, unemployment: 3.3, population: 576851 }
@@ -62,21 +62,24 @@ const statNumbers = document.querySelectorAll('.stat-number');
 // Load real data from JSON files
 async function loadRealData() {
     try {
-        const [njResponse, nyResponse, caResponse] = await Promise.all([
+        const [njResponse, nyResponse, caResponse, waResponse] = await Promise.all([
             fetch('NJ.json'),
             fetch('NY.json'),
-            fetch('CA.json')
+            fetch('CA.json'),
+            fetch('WA.json')
         ]);
-        
+
         const njData = await njResponse.json();
         const nyData = await nyResponse.json();
         const caData = await caResponse.json();
-        
+        const waData = await waResponse.json();
+
         return {
             nj: njData,
             ny: nyData,
             ca: caData,
-            totalLayoffs: njData.totalLayoffs + nyData.totalLayoffs + caData.totalLayoffs
+            wa: waData,
+            totalLayoffs: njData.totalLayoffs + nyData.totalLayoffs + caData.totalLayoffs + waData.totalLayoffs
         };
     } catch (error) {
         console.error('Error loading real data:', error);
@@ -201,10 +204,11 @@ document.addEventListener('DOMContentLoaded', async () => {
         // Update the change text to reflect real data
         const totalLayoffsChange = document.querySelector('.stat-change.positive');
         if (totalLayoffsChange) {
-            const njUpcoming = realData.nj.upcomingLayoffs.length;
-            const nyUpcoming = realData.ny.upcomingLayoffs.length;
-            const caUpcoming = realData.ca.upcomingLayoffs.length;
-            const totalUpcoming = njUpcoming + nyUpcoming + caUpcoming;
+                const njUpcoming = realData.nj.upcomingLayoffs.length;
+                const nyUpcoming = realData.ny.upcomingLayoffs.length;
+                const caUpcoming = realData.ca.upcomingLayoffs.length;
+                const waUpcoming = realData.wa.upcomingLayoffs.length;
+                const totalUpcoming = njUpcoming + nyUpcoming + caUpcoming + waUpcoming;
             totalLayoffsChange.textContent = `${totalUpcoming} upcoming layoffs scheduled`;
         }
     }
